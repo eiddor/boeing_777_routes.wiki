@@ -38,8 +38,8 @@
 
 | Airline     | Flight Number   | Departure                      | Departure ICAO   | Arrival                        | Arrival ICAO   | Flight Time   |
 |:------------|:----------------|:-------------------------------|:-----------------|:-------------------------------|:---------------|:--------------|
-| Air Austral | REU974          | Charles de Gaulle/Roissy (CDG) | nan              | Roland Garros (RUN)            | FMEE           | 10:50         |
-| Air Austral | REU975          | Roland Garros (RUN)            | FMEE             | Charles de Gaulle/Roissy (CDG) | nan            | 11:15         |
+| Air Austral | REU974          | Charles de Gaulle/Roissy (CDG) | LFPG             | Roland Garros (RUN)            | FMEE           | 10:50         |
+| Air Austral | REU975          | Roland Garros (RUN)            | FMEE             | Charles de Gaulle/Roissy (CDG) | LFPG           | 11:15         |
 
 </details>
 
@@ -61,8 +61,8 @@
 | Air Canada | ACA853          | London Heathrow (LHR)                     | EGLL             | Toronto Pearson Int'l (YYZ) | CYYZ           | 7:35          |
 | Air Canada | ACA857          | London Heathrow (LHR)                     | EGLL             | Toronto Pearson Int'l (YYZ) | CYYZ           | 7:25          |
 | Air Canada | ACA861          | London Heathrow (LHR)                     | EGLL             | Vancouver Int'l (YVR)       | CYVR           | 9:25          |
-| Air Canada | ACA873          | Charles de Gaulle/Roissy (CDG)            | nan              | Toronto Pearson Int'l (YYZ) | CYYZ           | 7:55          |
-| Air Canada | ACA875          | Charles de Gaulle/Roissy (CDG)            | nan              | Montreal-Trudeau (YUL)      | CYUL           | 7:15          |
+| Air Canada | ACA873          | Charles de Gaulle/Roissy (CDG)            | LFPG             | Toronto Pearson Int'l (YYZ) | CYYZ           | 7:55          |
+| Air Canada | ACA875          | Charles de Gaulle/Roissy (CDG)            | LFPG             | Montreal-Trudeau (YUL)      | CYUL           | 7:15          |
 | Air Canada | ACA891          | Leonardo da Vinci Int'l (FCO)             | LIRF             | Toronto Pearson Int'l (YYZ) | CYYZ           | 9:08          |
 | Air Canada | ACA893          | Leonardo da Vinci Int'l (FCO)             | LIRF             | Montreal-Trudeau (YUL)      | CYUL           | 8:40          |
 | Air Canada | ACA897          | Athens Int'l, Eleftherios Venizelos (ATH) | LGAV             | Toronto Pearson Int'l (YYZ) | CYYZ           | 10:25         |
@@ -77,7 +77,7 @@
 | Airline   | Flight Number   | Departure                     | Departure ICAO   | Arrival                        | Arrival ICAO   | Flight Time   |
 |:----------|:----------------|:------------------------------|:-----------------|:-------------------------------|:---------------|:--------------|
 | Air China | CCA817          | Beijing Capital Int'l (PEK)   | ZBAA             | Washington Dulles Intl (IAD)   | KIAD           | 14:45         |
-| Air China | CCA933          | Beijing Capital Int'l (PEK)   | ZBAA             | Charles de Gaulle/Roissy (CDG) | nan            | 10:37         |
+| Air China | CCA933          | Beijing Capital Int'l (PEK)   | ZBAA             | Charles de Gaulle/Roissy (CDG) | LFPG           | 10:37         |
 | Air China | CCA940          | Leonardo da Vinci Int'l (FCO) | LIRF             | Beijing Capital Int'l (PEK)    | ZBAA           | 9:48          |
 | Air China | CCA983          | Beijing Capital Int'l (PEK)   | ZBAA             | Los Angeles Intl (LAX)         | KLAX           | 12:11         |
 | Air China | CCA984          | Los Angeles Intl (LAX)        | KLAX             | Beijing Capital Int'l (PEK)    | ZBAA           | 15:05         |
@@ -94,41 +94,41 @@
 
 | Airline    | Flight Number   | Departure                        | Departure ICAO          | Arrival                          | Arrival ICAO   | Flight Time   |
 |:-----------|:----------------|:---------------------------------|:------------------------|:---------------------------------|:---------------|:--------------|
-| Air France | AFR4            | Charles de Gaulle/Roissy (CDG)   | nan                     | John F Kennedy Intl (JFK)        | KJFK           | 7:24          |
-| Air France | AFR8            | Charles de Gaulle/Roissy (CDG)   | nan                     | John F Kennedy Intl (JFK)        | KJFK           | 7:29          |
-| Air France | AFR10           | Charles de Gaulle/Roissy (CDG)   | nan                     | John F Kennedy Intl (JFK)        | KJFK           | 7:30          |
-| Air France | AFR20           | Charles de Gaulle/Roissy (CDG)   | nan                     | Los Angeles Intl (LAX)           | KLAX           | 11:04         |
-| Air France | AFR22           | Charles de Gaulle/Roissy (CDG)   | nan                     | Los Angeles Intl (LAX)           | KLAX           | 10:54         |
-| Air France | AFR24           | Charles de Gaulle/Roissy (CDG)   | nan                     | Los Angeles Intl (LAX)           | KLAX           | 11:02         |
-| Air France | AFR84           | Charles de Gaulle/Roissy (CDG)   | nan                     | San Francisco Int'l (SFO)        | KSFO           | 10:59         |
-| Air France | AFR90           | Charles de Gaulle/Roissy (CDG)   | nan                     | Miami Intl (MIA)                 | KMIA           | 8:48          |
-| Air France | AFR111          | Shanghai Pudong Int'l (PVG)      | ZSPD                    | Charles de Gaulle/Roissy (CDG)   | nan            | 14:20         |
-| Air France | AFR162          | Charles de Gaulle/Roissy (CDG)   | nan                     | Tokyo Int'l (HND)                | RJTT           | 12:49         |
-| Air France | AFR163          | Tokyo Int'l (HND)                | RJTT                    | Charles de Gaulle/Roissy (CDG)   | nan            | 14:21         |
-| Air France | AFR245          | Narita Int'l (NRT)               | RJAA                    | Charles de Gaulle/Roissy (CDG)   | nan            | 14:12         |
-| Air France | AFR246          | Charles de Gaulle/Roissy (CDG)   | nan                     | Narita Int'l (NRT)               | RJAA           | 12:53         |
-| Air France | AFR257          | Singapore Changi (SIN)           | WSSS                    | Charles de Gaulle/Roissy (CDG)   | nan            | 12:40         |
-| Air France | AFR264          | Charles de Gaulle/Roissy (CDG)   | nan                     | Incheon Int'l (ICN)              | RKSI           | 11:18         |
-| Air France | AFR267          | Incheon Int'l (ICN)              | RKSI                    | Charles de Gaulle/Roissy (CDG)   | nan            | 13:06         |
-| Air France | AFR292          | Charles de Gaulle/Roissy (CDG)   | nan                     | Kansai Int'l (KIX)               | RJBB           | 12:21         |
-| Air France | AFR293          | Tokyo Int'l (HND)                | RJTT                    | Charles de Gaulle/Roissy (CDG)   | nan            | 14:35         |
-| Air France | AFR353          | Quebec/Jean Lesage Int'l (YQB)   | Jean Lesage Int'l (CYQB | Charles de Gaulle/Roissy (CDG)   | nan            | 6:15          |
-| Air France | AFR374          | Charles de Gaulle/Roissy (CDG)   | nan                     | Vancouver Int'l (YVR)            | CYVR           | 9:20          |
-| Air France | AFR442          | Charles de Gaulle/Roissy (CDG)   | nan                     | Rio de Janeiro/Galeao Intl (GIG) | nan            | 10:35         |
-| Air France | AFR443          | Rio de Janeiro/Galeao Intl (GIG) | nan                     | Charles de Gaulle/Roissy (CDG)   | nan            | 10:35         |
-| Air France | AFR460          | Charles de Gaulle/Roissy (CDG)   | nan                     | São Paulo-Guarulhos Int'l (GRU)  | SBGR           | 10:47         |
-| Air France | AFR647          | Roland Garros (RUN)              | FMEE                    | Charles de Gaulle/Roissy (CDG)   | nan            | 10:56         |
+| Air France | AFR4            | Charles de Gaulle/Roissy (CDG)   | LFPG                    | John F Kennedy Intl (JFK)        | KJFK           | 7:24          |
+| Air France | AFR8            | Charles de Gaulle/Roissy (CDG)   | LFPG                    | John F Kennedy Intl (JFK)        | KJFK           | 7:29          |
+| Air France | AFR10           | Charles de Gaulle/Roissy (CDG)   | LFPG                    | John F Kennedy Intl (JFK)        | KJFK           | 7:30          |
+| Air France | AFR20           | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Los Angeles Intl (LAX)           | KLAX           | 11:04         |
+| Air France | AFR22           | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Los Angeles Intl (LAX)           | KLAX           | 10:54         |
+| Air France | AFR24           | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Los Angeles Intl (LAX)           | KLAX           | 11:02         |
+| Air France | AFR84           | Charles de Gaulle/Roissy (CDG)   | LFPG                    | San Francisco Int'l (SFO)        | KSFO           | 10:59         |
+| Air France | AFR90           | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Miami Intl (MIA)                 | KMIA           | 8:48          |
+| Air France | AFR111          | Shanghai Pudong Int'l (PVG)      | ZSPD                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 14:20         |
+| Air France | AFR162          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Tokyo Int'l (HND)                | RJTT           | 12:49         |
+| Air France | AFR163          | Tokyo Int'l (HND)                | RJTT                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 14:21         |
+| Air France | AFR245          | Narita Int'l (NRT)               | RJAA                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 14:12         |
+| Air France | AFR246          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Narita Int'l (NRT)               | RJAA           | 12:53         |
+| Air France | AFR257          | Singapore Changi (SIN)           | WSSS                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 12:40         |
+| Air France | AFR264          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Incheon Int'l (ICN)              | RKSI           | 11:18         |
+| Air France | AFR267          | Incheon Int'l (ICN)              | RKSI                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 13:06         |
+| Air France | AFR292          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Kansai Int'l (KIX)               | RJBB           | 12:21         |
+| Air France | AFR293          | Tokyo Int'l (HND)                | RJTT                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 14:35         |
+| Air France | AFR353          | Quebec/Jean Lesage Int'l (YQB)   | Jean Lesage Int'l (CYQB | Charles de Gaulle/Roissy (CDG)   | LFPG           | 6:15          |
+| Air France | AFR374          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Vancouver Int'l (YVR)            | CYVR           | 9:20          |
+| Air France | AFR442          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Rio de Janeiro/Galeao Intl (GIG) | SBGL           | 10:35         |
+| Air France | AFR443          | Rio de Janeiro/Galeao Intl (GIG) | SBGL                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 10:35         |
+| Air France | AFR460          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | São Paulo-Guarulhos Int'l (GRU)  | SBGR           | 10:47         |
+| Air France | AFR647          | Roland Garros (RUN)              | FMEE                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 10:56         |
 | Air France | AFR648          | Paris Orly (ORY)                 | LFPO                    | Roland Garros (RUN)              | FMEE           | 10:32         |
-| Air France | AFR650          | Charles de Gaulle/Roissy (CDG)   | nan                     | Cancun Int'l (CUN)               | MMUN           | 9:49          |
-| Air France | AFR652          | Charles de Gaulle/Roissy (CDG)   | nan                     | Roland Garros (RUN)              | FMEE           | 10:38         |
+| Air France | AFR650          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Cancun Int'l (CUN)               | MMUN           | 9:49          |
+| Air France | AFR652          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Roland Garros (RUN)              | FMEE           | 10:38         |
 | Air France | AFR671          | Roland Garros (RUN)              | FMEE                    | Paris Orly (ORY)                 | LFPO           | 11:10         |
-| Air France | AFR718          | Charles de Gaulle/Roissy (CDG)   | nan                     | Blaise Diagne (DSS)              | GOBD           | 4:57          |
-| Air France | AFR758          | Charles de Gaulle/Roissy (CDG)   | nan                     | Pôle Caraïbes (PTP)              | TFFR           | 8:20          |
+| Air France | AFR718          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Blaise Diagne (DSS)              | GOBD           | 4:57          |
+| Air France | AFR758          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Pôle Caraïbes (PTP)              | TFFR           | 8:20          |
 | Air France | AFR770          | Paris Orly (ORY)                 | LFPO                    | Pôle Caraïbes (PTP)              | TFFR           | 8:23          |
-| Air France | AFR816          | Charles de Gaulle/Roissy (CDG)   | nan                     | Martinique Aime Cesaire (FDF)    | TFFF           | 8:17          |
+| Air France | AFR816          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Martinique Aime Cesaire (FDF)    | TFFF           | 8:17          |
 | Air France | AFR842          | Paris Orly (ORY)                 | LFPO                    | Martinique Aime Cesaire (FDF)    | TFFF           | 8:20          |
-| Air France | AFR995          | OR Tambo Int'l (JNB)             | FAOR                    | Charles de Gaulle/Roissy (CDG)   | nan            | 10:42         |
-| Air France | AFR4081         | Toronto Pearson Int'l (YYZ)      | CYYZ                    | Charles de Gaulle/Roissy (CDG)   | nan            | 6:26          |
+| Air France | AFR995          | OR Tambo Int'l (JNB)             | FAOR                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 10:42         |
+| Air France | AFR4081         | Toronto Pearson Int'l (YYZ)      | CYYZ                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 6:26          |
 | Air France | AFR4241         | Bastia Poretta (BIA)             | LFKB                    | Paris Orly (ORY)                 | LFPO           | 1:17          |
 
 </details>
@@ -163,7 +163,7 @@
 | Air New Zealand | ANZ7            | San Francisco Int'l (SFO)  | KSFO             | Auckland (AKL)             | NZAA           | 11:48         |
 | Air New Zealand | ANZ28           | Auckland (AKL)             | NZAA             | Houston Bush Int'ctl (IAH) | KIAH           | 13:09         |
 | Air New Zealand | ANZ29           | Houston Bush Int'ctl (IAH) | KIAH             | Auckland (AKL)             | NZAA           | 13:01         |
-| Air New Zealand | ANZ65           | Ngurah Rai/Bali Intl (DPS) | nan              | Auckland (AKL)             | NZAA           | 6:33          |
+| Air New Zealand | ANZ65           | Ngurah Rai/Bali Intl (DPS) | WADD             | Auckland (AKL)             | NZAA           | 6:33          |
 | Air New Zealand | ANZ283          | Singapore Changi (SIN)     | WSSS             | Auckland (AKL)             | NZAA           | 8:36          |
 
 </details>
@@ -196,7 +196,7 @@
 |:------------------|:----------------|:-------------------------------|:-----------------|:-----------------------------|:---------------|:--------------|
 | American Airlines | AAL21           | London Heathrow (LHR)          | EGLL             | Dallas-Fort Worth Intl (DFW) | KDFW           | 9:16          |
 | American Airlines | AAL39           | London Heathrow (LHR)          | EGLL             | Miami Intl (MIA)             | KMIA           | 8:40          |
-| American Airlines | AAL45           | Charles de Gaulle/Roissy (CDG) | nan              | John F Kennedy Intl (JFK)    | KJFK           | 7:22          |
+| American Airlines | AAL45           | Charles de Gaulle/Roissy (CDG) | LFPG             | John F Kennedy Intl (JFK)    | KJFK           | 7:22          |
 | American Airlines | AAL51           | London Heathrow (LHR)          | EGLL             | Dallas-Fort Worth Intl (DFW) | KDFW           | 9:13          |
 | American Airlines | AAL72           | Sydney (SYD)                   | YSSY             | Los Angeles Intl (LAX)       | KLAX           | 12:46         |
 | American Airlines | AAL73           | Los Angeles Intl (LAX)         | KLAX             | Sydney (SYD)                 | YSSY           | 14:13         |
@@ -253,8 +253,8 @@
 | Cathay Pacific Airways | CPA252          | London Heathrow (LHR)          | EGLL             | Hong Kong Int'l (HKG)          | VHHH           | 11:43         |
 | Cathay Pacific Airways | CPA253          | Hong Kong Int'l (HKG)          | VHHH             | London Heathrow (LHR)          | EGLL           | 13:43         |
 | Cathay Pacific Airways | CPA255          | Hong Kong Int'l (HKG)          | VHHH             | London Heathrow (LHR)          | EGLL           | 13:31         |
-| Cathay Pacific Airways | CPA260          | Charles de Gaulle/Roissy (CDG) | nan              | Hong Kong Int'l (HKG)          | VHHH           | 10:30         |
-| Cathay Pacific Airways | CPA261          | Hong Kong Int'l (HKG)          | VHHH             | Charles de Gaulle/Roissy (CDG) | nan            | 13:02         |
+| Cathay Pacific Airways | CPA260          | Charles de Gaulle/Roissy (CDG) | LFPG             | Hong Kong Int'l (HKG)          | VHHH           | 10:30         |
+| Cathay Pacific Airways | CPA261          | Hong Kong Int'l (HKG)          | VHHH             | Charles de Gaulle/Roissy (CDG) | LFPG           | 13:02         |
 | Cathay Pacific Airways | CPA331          | Beijing Capital Int'l (PEK)    | ZBAA             | Hong Kong Int'l (HKG)          | VHHH           | 3:01          |
 | Cathay Pacific Airways | CPA542          | Hong Kong Int'l (HKG)          | VHHH             | Tokyo Int'l (HND)              | RJTT           | 4:07          |
 | Cathay Pacific Airways | CPA549          | Tokyo Int'l (HND)              | RJTT             | Hong Kong Int'l (HKG)          | VHHH           | 3:46          |
@@ -291,7 +291,7 @@
 | China Airlines | CAL24           | Taiwan Taoyuan Int'l (TPE) | RCTP             | Ontario Intl (ONT)         | KONT           | 11:12         |
 | China Airlines | CAL61           | Taiwan Taoyuan Int'l (TPE) | RCTP             | Frankfurt Int'l (FRA)      | EDDF           | 11:41         |
 | China Airlines | CAL62           | Frankfurt Int'l (FRA)      | EDDF             | Taiwan Taoyuan Int'l (TPE) | RCTP           | 12:53         |
-| China Airlines | CAL772          | Ngurah Rai/Bali Intl (DPS) | nan              | Taiwan Taoyuan Int'l (TPE) | RCTP           | 4:33          |
+| China Airlines | CAL772          | Ngurah Rai/Bali Intl (DPS) | WADD             | Taiwan Taoyuan Int'l (TPE) | RCTP           | 4:33          |
 
 </details>
 
@@ -351,7 +351,7 @@
 | EVA Air   | EVA56           | Taiwan Taoyuan Int'l (TPE)       | RCTP             | Chicago O'Hare Intl (ORD)   | KORD           | 13:19         |
 | EVA Air   | EVA67           | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | London Heathrow (LHR)       | EGLL           | 11:47         |
 | EVA Air   | EVA75           | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Amsterdam Schiphol (AMS)    | EHAM           | 11:14         |
-| EVA Air   | EVA88           | Charles de Gaulle/Roissy (CDG)   | nan              | Taiwan Taoyuan Int'l (TPE)  | RCTP           | 12:56         |
+| EVA Air   | EVA88           | Charles de Gaulle/Roissy (CDG)   | LFPG             | Taiwan Taoyuan Int'l (TPE)  | RCTP           | 12:56         |
 
 </details>
 
@@ -443,8 +443,8 @@
 | Emirates Airlines | UAE395          | Noi Bai Int'l (HAN)                       | VVNB             | Dubai Int'l (DXB)                                 | OMDB           | 5:48          |
 | Emirates Airlines | UAE396          | Dubai Int'l (DXB)                         | OMDB             | Phuket Int'l (HKT)                                | VTSP           | 6:09          |
 | Emirates Airlines | UAE397          | Phuket Int'l (HKT)                        | VTSP             | Dubai Int'l (DXB)                                 | OMDB           | 5:39          |
-| Emirates Airlines | UAE398          | Dubai Int'l (DXB)                         | OMDB             | Ngurah Rai/Bali Intl (DPS)                        | nan            | 8:55          |
-| Emirates Airlines | UAE399          | Ngurah Rai/Bali Intl (DPS)                | nan              | Dubai Int'l (DXB)                                 | OMDB           | 8:22          |
+| Emirates Airlines | UAE398          | Dubai Int'l (DXB)                         | OMDB             | Ngurah Rai/Bali Intl (DPS)                        | WADD           | 8:55          |
+| Emirates Airlines | UAE399          | Ngurah Rai/Bali Intl (DPS)                | WADD             | Dubai Int'l (DXB)                                 | OMDB           | 8:22          |
 | Emirates Airlines | UAE404          | Dubai Int'l (DXB)                         | OMDB             | Singapore Changi (SIN)                            | WSSS           | 7:17          |
 | Emirates Airlines | UAE405          | Melbourne Tullamarine (MEL)               | YMML             | Singapore Changi (SIN)                            | WSSS           | 7:30          |
 | Emirates Airlines | UAE430          | Dubai Int'l (DXB)                         | OMDB             | Brisbane (BNE)                                    | YBBN           | 13:06         |
@@ -486,9 +486,9 @@
 | Emirates Airlines | UAE857          | Dubai Int'l (DXB)                         | OMDB             | Kuwait Int'l (KWI)                                | OKKK           | 1:22          |
 | Emirates Airlines | UAE860          | Kuwait Int'l (KWI)                        | OKKK             | Dubai Int'l (DXB)                                 | OMDB           | 1:28          |
 | Emirates Airlines | UAE905          | Dubai Int'l (DXB)                         | OMDB             | Queen Alia Int'l (AMM)                            | OJAI           | 2:37          |
-| Emirates Airlines | UAE953          | Dubai Int'l (DXB)                         | OMDB             | Beirut Air Base/Rafic Hariri Int'l (BEY)          | nan            | 3:36          |
-| Emirates Airlines | UAE954          | Beirut Air Base/Rafic Hariri Int'l (BEY)  | nan              | Dubai Int'l (DXB)                                 | OMDB           | 3:47          |
-| Emirates Airlines | UAE958          | Beirut Air Base/Rafic Hariri Int'l (BEY)  | nan              | Dubai Int'l (DXB)                                 | OMDB           | 3:51          |
+| Emirates Airlines | UAE953          | Dubai Int'l (DXB)                         | OMDB             | Beirut Air Base/Rafic Hariri Int'l (BEY)          | OLBA           | 3:36          |
+| Emirates Airlines | UAE954          | Beirut Air Base/Rafic Hariri Int'l (BEY)  | OLBA             | Dubai Int'l (DXB)                                 | OMDB           | 3:47          |
+| Emirates Airlines | UAE958          | Beirut Air Base/Rafic Hariri Int'l (BEY)  | OLBA             | Dubai Int'l (DXB)                                 | OMDB           | 3:51          |
 
 </details>
 
@@ -544,8 +544,8 @@
 | Japan Airlines | JAL34           | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Tokyo Int'l (HND)              | RJTT           | 5:55          |
 | Japan Airlines | JAL43           | Tokyo Int'l (HND)                | RJTT             | London Heathrow (LHR)          | EGLL           | 13:45         |
 | Japan Airlines | JAL44           | London Heathrow (LHR)            | EGLL             | Tokyo Int'l (HND)              | RJTT           | 13:40         |
-| Japan Airlines | JAL45           | Tokyo Int'l (HND)                | RJTT             | Charles de Gaulle/Roissy (CDG) | nan            | 14:15         |
-| Japan Airlines | JAL46           | Charles de Gaulle/Roissy (CDG)   | nan              | Tokyo Int'l (HND)              | RJTT           | 12:55         |
+| Japan Airlines | JAL45           | Tokyo Int'l (HND)                | RJTT             | Charles de Gaulle/Roissy (CDG) | LFPG           | 14:15         |
+| Japan Airlines | JAL46           | Charles de Gaulle/Roissy (CDG)   | LFPG             | Tokyo Int'l (HND)              | RJTT           | 12:55         |
 | Japan Airlines | JAL51           | Tokyo Int'l (HND)                | RJTT             | Sydney (SYD)                   | YSSY           | 8:50          |
 
 </details>
@@ -595,21 +595,21 @@
 | Korean Air | KAL616          | Mactan-Cebu Int'l (CEB)            | RPVM             | Incheon Int'l (ICN)                | RKSI           | 4:11          |
 | Korean Air | KAL627          | Incheon Int'l (ICN)                | RKSI             | Jakarta-Soekarno-Hatta Int'l (CGK) | WIII           | 6:30          |
 | Korean Air | KAL628          | Jakarta-Soekarno-Hatta Int'l (CGK) | WIII             | Incheon Int'l (ICN)                | RKSI           | 7:05          |
-| Korean Air | KAL629          | Incheon Int'l (ICN)                | RKSI             | Ngurah Rai/Bali Intl (DPS)         | nan            | 6:16          |
-| Korean Air | KAL630          | Ngurah Rai/Bali Intl (DPS)         | nan              | Incheon Int'l (ICN)                | RKSI           | 6:42          |
+| Korean Air | KAL629          | Incheon Int'l (ICN)                | RKSI             | Ngurah Rai/Bali Intl (DPS)         | WADD           | 6:16          |
+| Korean Air | KAL630          | Ngurah Rai/Bali Intl (DPS)         | WADD             | Incheon Int'l (ICN)                | RKSI           | 6:42          |
 | Korean Air | KAL644          | Singapore Changi (SIN)             | WSSS             | Incheon Int'l (ICN)                | RKSI           | 6:26          |
 | Korean Air | KAL645          | Incheon Int'l (ICN)                | RKSI             | Singapore Changi (SIN)             | WSSS           | 5:53          |
 | Korean Air | KAL646          | Singapore Changi (SIN)             | WSSS             | Incheon Int'l (ICN)                | RKSI           | 6:10          |
 | Korean Air | KAL651          | Incheon Int'l (ICN)                | RKSI             | Suvarnabhumi Bangkok Int'l (BKK)   | VTBS           | 5:10          |
 | Korean Air | KAL652          | Suvarnabhumi Bangkok Int'l (BKK)   | VTBS             | Incheon Int'l (ICN)                | RKSI           | 5:02          |
-| Korean Air | KAL901          | Incheon Int'l (ICN)                | RKSI             | Charles de Gaulle/Roissy (CDG)     | nan            | 13:27         |
+| Korean Air | KAL901          | Incheon Int'l (ICN)                | RKSI             | Charles de Gaulle/Roissy (CDG)     | LFPG           | 13:27         |
 | Korean Air | KAL917          | Incheon Int'l (ICN)                | RKSI             | Zurich (ZRH)                       | LSZH           | 12:44         |
 | Korean Air | KAL925          | Incheon Int'l (ICN)                | RKSI             | Amsterdam Schiphol (AMS)           | EHAM           | 13:24         |
 | Korean Air | KAL931          | Incheon Int'l (ICN)                | RKSI             | Leonardo da Vinci Int'l (FCO)      | LIRF           | 12:27         |
 | Korean Air | KAL938          | Vienna Int'l (VIE)                 | LOWW             | Incheon Int'l (ICN)                | RKSI           | 10:01         |
 | Korean Air | KAL945          | Incheon Int'l (ICN)                | RKSI             | Frankfurt Int'l (FRA)              | EDDF           | 13:01         |
 | Korean Air | KAL946          | Frankfurt Int'l (FRA)              | EDDF             | Incheon Int'l (ICN)                | RKSI           | 11:01         |
-| Korean Air | KAL8902         | Charles de Gaulle/Roissy (CDG)     | nan              | Incheon Int'l (ICN)                | RKSI           | 11:24         |
+| Korean Air | KAL8902         | Charles de Gaulle/Roissy (CDG)     | LFPG             | Incheon Int'l (ICN)                | RKSI           | 11:24         |
 
 </details>
 
@@ -669,7 +669,7 @@
 | Qatar Airways | QTR7            | Hamad Int'l (DOH)                          | OTHH             | London Heathrow (LHR)              | EGLL           | 6:55          |
 | Qatar Airways | QTR8            | London Heathrow (LHR)                      | EGLL             | Hamad Int'l (DOH)                  | OTHH           | 6:25          |
 | Qatar Airways | QTR12           | London Heathrow (LHR)                      | EGLL             | Hamad Int'l (DOH)                  | OTHH           | 6:25          |
-| Qatar Airways | QTR42           | Charles de Gaulle/Roissy (CDG)             | nan              | Hamad Int'l (DOH)                  | OTHH           | 6:05          |
+| Qatar Airways | QTR42           | Charles de Gaulle/Roissy (CDG)             | LFPG             | Hamad Int'l (DOH)                  | OTHH           | 6:05          |
 | Qatar Airways | QTR67           | Hamad Int'l (DOH)                          | OTHH             | Frankfurt Int'l (FRA)              | EDDF           | 6:05          |
 | Qatar Airways | QTR68           | Frankfurt Int'l (FRA)                      | EDDF             | Hamad Int'l (DOH)                  | OTHH           | 5:35          |
 | Qatar Airways | QTR70           | Frankfurt Int'l (FRA)                      | EDDF             | Hamad Int'l (DOH)                  | OTHH           | 5:35          |
@@ -771,8 +771,8 @@
 | Singapore Airlines | SIA305          | London Heathrow (LHR)          | EGLL             | Singapore Changi (SIN)         | WSSS           | 12:55         |
 | Singapore Airlines | SIA306          | Singapore Changi (SIN)         | WSSS             | London Heathrow (LHR)          | EGLL           | 13:25         |
 | Singapore Airlines | SIA318          | Singapore Changi (SIN)         | WSSS             | London Heathrow (LHR)          | EGLL           | 13:30         |
-| Singapore Airlines | SIA335          | Charles de Gaulle/Roissy (CDG) | nan              | Singapore Changi (SIN)         | WSSS           | 12:40         |
-| Singapore Airlines | SIA336          | Singapore Changi (SIN)         | WSSS             | Charles de Gaulle/Roissy (CDG) | nan            | 13:08         |
+| Singapore Airlines | SIA335          | Charles de Gaulle/Roissy (CDG) | LFPG             | Singapore Changi (SIN)         | WSSS           | 12:40         |
+| Singapore Airlines | SIA336          | Singapore Changi (SIN)         | WSSS             | Charles de Gaulle/Roissy (CDG) | LFPG           | 13:08         |
 | Singapore Airlines | SIA345          | Zurich (ZRH)                   | LSZH             | Singapore Changi (SIN)         | WSSS           | 11:54         |
 | Singapore Airlines | SIA346          | Singapore Changi (SIN)         | WSSS             | Zurich (ZRH)                   | LSZH           | 12:25         |
 | Singapore Airlines | SIA403          | Indira Gandhi Int'l (DEL)      | VIDP             | Singapore Changi (SIN)         | WSSS           | 5:35          |
@@ -821,7 +821,7 @@
 |:-------------|:----------------|:---------------------------------|:-----------------|:---------------------------------|:---------------|:--------------|
 | Thai Airways | THA316          | Indira Gandhi Int'l (DEL)        | VIDP             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 4:11          |
 | Thai Airways | THA409          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Singapore Changi (SIN)           | WSSS           | 2:05          |
-| Thai Airways | THA432          | Ngurah Rai/Bali Intl (DPS)       | nan              | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 3:50          |
+| Thai Airways | THA432          | Ngurah Rai/Bali Intl (DPS)       | WADD             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 3:50          |
 | Thai Airways | THA622          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Kansai Int'l (KIX)               | RJBB           | 5:11          |
 | Thai Airways | THA660          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Tokyo Int'l (HND)                | RJTT           | 5:50          |
 | Thai Airways | THA661          | Tokyo Int'l (HND)                | RJTT             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 6:10          |
@@ -834,8 +834,8 @@
 | Thai Airways | THA921          | Frankfurt Int'l (FRA)            | EDDF             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 10:20         |
 | Thai Airways | THA922          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Frankfurt Int'l (FRA)            | EDDF           | 11:15         |
 | Thai Airways | THA923          | Frankfurt Int'l (FRA)            | EDDF             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 10:10         |
-| Thai Airways | THA930          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Charles de Gaulle/Roissy (CDG)   | nan            | 11:45         |
-| Thai Airways | THA931          | Charles de Gaulle/Roissy (CDG)   | nan              | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 10:55         |
+| Thai Airways | THA930          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Charles de Gaulle/Roissy (CDG)   | LFPG           | 11:45         |
+| Thai Airways | THA931          | Charles de Gaulle/Roissy (CDG)   | LFPG             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 10:55         |
 | Thai Airways | THA950          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Copenhagen (CPH)                 | EKCH           | 11:10         |
 | Thai Airways | THA951          | Copenhagen (CPH)                 | EKCH             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 10:15         |
 | Thai Airways | THA970          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Zurich (ZRH)                     | LSZH           | 11:25         |
