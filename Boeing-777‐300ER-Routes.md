@@ -1,55 +1,59 @@
 <details>
 <summary>Aeroflot</summary>
 
-| Airline   | Flight Number   | Departure                    | Departure ICAO   | Arrival                          | Arrival ICAO   | Flight Time   |
-|:----------|:----------------|:-----------------------------|:-----------------|:---------------------------------|:---------------|:--------------|
-| Aeroflot  | AFL209          | Shanghai Pudong Int'l (PVG)  | ZSPD             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:05          |
-| Aeroflot  | AFL220          | Sheremetyevo Int'l (SVO)     | UUEE             | Guangzhou Baiyun Int'l (CAN)     | ZGGG           | 8:44          |
-| Aeroflot  | AFL221          | Guangzhou Baiyun Int'l (CAN) | ZGGG             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:11          |
-| Aeroflot  | AFL272          | Sheremetyevo Int'l (SVO)     | UUEE             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 9:00          |
-| Aeroflot  | AFL274          | Sheremetyevo Int'l (SVO)     | UUEE             | Phuket Int'l (HKT)               | VTSP           | 9:20          |
-| Aeroflot  | AFL275          | Phuket Int'l (HKT)           | VTSP             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:40          |
-| Aeroflot  | AFL320          | Sheremetyevo Int'l (SVO)     | UUEE             | Male Int'l (MLE)                 | VRMM           | 8:30          |
-| Aeroflot  | AFL321          | Male Int'l (MLE)             | VRMM             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:10          |
-| Aeroflot  | AFL639          | Phuket Int'l (HKT)           | VTSP             | Vladivostok Int'l (VVO)          | UHWW           | 6:50          |
-| Aeroflot  | AFL1020         | Sheremetyevo Int'l (SVO)     | UUEE             | Koltsovo Int'l (SVX)             | USSS           | 2:20          |
-| Aeroflot  | AFL1021         | Koltsovo Int'l (SVX)         | USSS             | Sheremetyevo Int'l (SVO)         | UUEE           | 1:50          |
-| Aeroflot  | AFL1704         | Sheremetyevo Int'l (SVO)     | UUEE             | Vladivostok Int'l (VVO)          | UHWW           | 7:50          |
-| Aeroflot  | AFL1707         | Vladivostok Int'l (VVO)      | UHWW             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:25          |
-| Aeroflot  | AFL1709         | Vladivostok Int'l (VVO)      | UHWW             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:25          |
-| Aeroflot  | AFL1710         | Sheremetyevo Int'l (SVO)     | UUEE             | Khabarovsk Novy (KHV)            | UHHH           | 7:15          |
-| Aeroflot  | AFL1712         | Sheremetyevo Int'l (SVO)     | UUEE             | Khabarovsk Novy (KHV)            | UHHH           | 7:10          |
-| Aeroflot  | AFL1713         | Khabarovsk Novy (KHV)        | UHHH             | Sheremetyevo Int'l (SVO)         | UUEE           | 7:45          |
-| Aeroflot  | AFL1714         | Sheremetyevo Int'l (SVO)     | UUEE             | Khabarovsk Novy (KHV)            | UHHH           | 7:15          |
-| Aeroflot  | AFL1715         | Khabarovsk Novy (KHV)        | UHHH             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:59          |
-| Aeroflot  | AFL1718         | Sheremetyevo Int'l (SVO)     | UUEE             | Khabarovsk Novy (KHV)            | UHHH           | 7:20          |
-| Aeroflot  | AFL1730         | Sheremetyevo Int'l (SVO)     | UUEE             | Yelizovo (PKC)                   | UHPP           | 8:00          |
-| Aeroflot  | AFL1732         | Sheremetyevo Int'l (SVO)     | UUEE             | Yelizovo (PKC)                   | UHPP           | 7:51          |
-| Aeroflot  | AFL1733         | Yelizovo (PKC)               | UHPP             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:25          |
-| Aeroflot  | AFL1734         | Sheremetyevo Int'l (SVO)     | UUEE             | Yelizovo (PKC)                   | UHPP           | 8:00          |
-| Aeroflot  | AFL1735         | Yelizovo (PKC)               | UHPP             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:15          |
-| Aeroflot  | AFL1742         | Sheremetyevo Int'l (SVO)     | UUEE             | Yuzhno-Sakhalinsk (UUS)          | UHSS           | 7:40          |
-| Aeroflot  | AFL1743         | Yuzhno-Sakhalinsk (UUS)      | UHSS             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:25          |
-| Aeroflot  | AFL1744         | Sheremetyevo Int'l (SVO)     | UUEE             | Yuzhno-Sakhalinsk (UUS)          | UHSS           | 7:45          |
-| Aeroflot  | AFL1756         | Sheremetyevo Int'l (SVO)     | UUEE             | Vladivostok Int'l (VVO)          | UHWW           | 7:50          |
-| Aeroflot  | AFL1760         | Sheremetyevo Int'l (SVO)     | UUEE             | Vladivostok Int'l (VVO)          | UHWW           | 8:09          |
-| Aeroflot  | AFL1863         | Zvartnots Int'l (EVN)        | UDYZ             | Sheremetyevo Int'l (SVO)         | UUEE           | 2:45          |
-| Aeroflot  | AFL2144         | Sheremetyevo Int'l (SVO)     | UUEE             | Antalya (AYT)                    | LTAI           | 4:25          |
-| Aeroflot  | AFL2145         | Antalya (AYT)                | LTAI             | Sheremetyevo Int'l (SVO)         | UUEE           | 4:20          |
-| Aeroflot  | AFL2146         | Sheremetyevo Int'l (SVO)     | UUEE             | Antalya (AYT)                    | LTAI           | 4:25          |
-| Aeroflot  | AFL2147         | Antalya (AYT)                | LTAI             | Sheremetyevo Int'l (SVO)         | UUEE           | 4:20          |
-| Aeroflot  | AFL2982         | Pulkovo (LED)                | ULLI             | Vladivostok Int'l (VVO)          | UHWW           | 7:48          |
+| Airline   | Flight Number   | Departure                        | Departure ICAO   | Arrival                          | Arrival ICAO   | Flight Time   |
+|:----------|:----------------|:---------------------------------|:-----------------|:---------------------------------|:---------------|:--------------|
+| Aeroflot  | AFL209          | Shanghai Pudong Int'l (PVG)      | ZSPD             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:05          |
+| Aeroflot  | AFL220          | Sheremetyevo Int'l (SVO)         | UUEE             | Guangzhou Baiyun Int'l (CAN)     | ZGGG           | 8:44          |
+| Aeroflot  | AFL221          | Guangzhou Baiyun Int'l (CAN)     | ZGGG             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:11          |
+| Aeroflot  | AFL272          | Sheremetyevo Int'l (SVO)         | UUEE             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 9:00          |
+| Aeroflot  | AFL273          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:25          |
+| Aeroflot  | AFL274          | Sheremetyevo Int'l (SVO)         | UUEE             | Phuket Int'l (HKT)               | VTSP           | 9:20          |
+| Aeroflot  | AFL275          | Phuket Int'l (HKT)               | VTSP             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:40          |
+| Aeroflot  | AFL320          | Sheremetyevo Int'l (SVO)         | UUEE             | Male Int'l (MLE)                 | VRMM           | 8:30          |
+| Aeroflot  | AFL321          | Male Int'l (MLE)                 | VRMM             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:10          |
+| Aeroflot  | AFL639          | Phuket Int'l (HKT)               | VTSP             | Vladivostok Int'l (VVO)          | UHWW           | 6:50          |
+| Aeroflot  | AFL1020         | Sheremetyevo Int'l (SVO)         | UUEE             | Koltsovo Int'l (SVX)             | USSS           | 2:20          |
+| Aeroflot  | AFL1021         | Koltsovo Int'l (SVX)             | USSS             | Sheremetyevo Int'l (SVO)         | UUEE           | 1:50          |
+| Aeroflot  | AFL1704         | Sheremetyevo Int'l (SVO)         | UUEE             | Vladivostok Int'l (VVO)          | UHWW           | 7:50          |
+| Aeroflot  | AFL1707         | Vladivostok Int'l (VVO)          | UHWW             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:25          |
+| Aeroflot  | AFL1709         | Vladivostok Int'l (VVO)          | UHWW             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:25          |
+| Aeroflot  | AFL1710         | Sheremetyevo Int'l (SVO)         | UUEE             | Khabarovsk Novy (KHV)            | UHHH           | 7:15          |
+| Aeroflot  | AFL1712         | Sheremetyevo Int'l (SVO)         | UUEE             | Khabarovsk Novy (KHV)            | UHHH           | 7:10          |
+| Aeroflot  | AFL1713         | Khabarovsk Novy (KHV)            | UHHH             | Sheremetyevo Int'l (SVO)         | UUEE           | 7:45          |
+| Aeroflot  | AFL1714         | Sheremetyevo Int'l (SVO)         | UUEE             | Khabarovsk Novy (KHV)            | UHHH           | 7:15          |
+| Aeroflot  | AFL1715         | Khabarovsk Novy (KHV)            | UHHH             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:59          |
+| Aeroflot  | AFL1718         | Sheremetyevo Int'l (SVO)         | UUEE             | Khabarovsk Novy (KHV)            | UHHH           | 7:20          |
+| Aeroflot  | AFL1730         | Sheremetyevo Int'l (SVO)         | UUEE             | Yelizovo (PKC)                   | UHPP           | 8:00          |
+| Aeroflot  | AFL1732         | Sheremetyevo Int'l (SVO)         | UUEE             | Yelizovo (PKC)                   | UHPP           | 7:51          |
+| Aeroflot  | AFL1733         | Yelizovo (PKC)                   | UHPP             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:25          |
+| Aeroflot  | AFL1734         | Sheremetyevo Int'l (SVO)         | UUEE             | Yelizovo (PKC)                   | UHPP           | 8:00          |
+| Aeroflot  | AFL1735         | Yelizovo (PKC)                   | UHPP             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:15          |
+| Aeroflot  | AFL1742         | Sheremetyevo Int'l (SVO)         | UUEE             | Yuzhno-Sakhalinsk (UUS)          | UHSS           | 7:40          |
+| Aeroflot  | AFL1743         | Yuzhno-Sakhalinsk (UUS)          | UHSS             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:25          |
+| Aeroflot  | AFL1744         | Sheremetyevo Int'l (SVO)         | UUEE             | Yuzhno-Sakhalinsk (UUS)          | UHSS           | 7:45          |
+| Aeroflot  | AFL1756         | Sheremetyevo Int'l (SVO)         | UUEE             | Vladivostok Int'l (VVO)          | UHWW           | 7:50          |
+| Aeroflot  | AFL1760         | Sheremetyevo Int'l (SVO)         | UUEE             | Vladivostok Int'l (VVO)          | UHWW           | 8:09          |
+| Aeroflot  | AFL1761         | Vladivostok Int'l (VVO)          | UHWW             | Sheremetyevo Int'l (SVO)         | UUEE           | 9:54          |
+| Aeroflot  | AFL1863         | Zvartnots Int'l (EVN)            | UDYZ             | Sheremetyevo Int'l (SVO)         | UUEE           | 2:45          |
+| Aeroflot  | AFL2144         | Sheremetyevo Int'l (SVO)         | UUEE             | Antalya (AYT)                    | LTAI           | 4:25          |
+| Aeroflot  | AFL2145         | Antalya (AYT)                    | LTAI             | Sheremetyevo Int'l (SVO)         | UUEE           | 4:20          |
+| Aeroflot  | AFL2146         | Sheremetyevo Int'l (SVO)         | UUEE             | Antalya (AYT)                    | LTAI           | 4:25          |
+| Aeroflot  | AFL2147         | Antalya (AYT)                    | LTAI             | Sheremetyevo Int'l (SVO)         | UUEE           | 4:20          |
+| Aeroflot  | AFL2982         | Pulkovo (LED)                    | ULLI             | Vladivostok Int'l (VVO)          | UHWW           | 7:48          |
 
 </details>
 
 <details>
 <summary>Air Austral</summary>
 
-| Airline     | Flight Number   | Departure                      | Departure ICAO   | Arrival                          | Arrival ICAO   | Flight Time   |
-|:------------|:----------------|:-------------------------------|:-----------------|:---------------------------------|:---------------|:--------------|
-| Air Austral | REU887          | Roland Garros (RUN)            | FMEE             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 8:00          |
-| Air Austral | REU974          | Charles de Gaulle/Roissy (CDG) | LFPG             | Roland Garros (RUN)              | FMEE           | 10:50         |
-| Air Austral | REU975          | Roland Garros (RUN)            | FMEE             | Charles de Gaulle/Roissy (CDG)   | LFPG           | 11:15         |
+| Airline     | Flight Number   | Departure                      | Departure ICAO   | Arrival                               | Arrival ICAO   | Flight Time   |
+|:------------|:----------------|:-------------------------------|:-----------------|:--------------------------------------|:---------------|:--------------|
+| Air Austral | REU108          | Roland Garros (RUN)            | FMEE             | Sir Seewoosagur Ramgoolam Int'l (MRU) | FIMP           | 0:25          |
+| Air Austral | REU887          | Roland Garros (RUN)            | FMEE             | Suvarnabhumi Bangkok Int'l (BKK)      | VTBS           | 8:00          |
+| Air Austral | REU971          | Roland Garros (RUN)            | FMEE             | Charles de Gaulle/Roissy (CDG)        | LFPG           | 11:15         |
+| Air Austral | REU974          | Charles de Gaulle/Roissy (CDG) | LFPG             | Roland Garros (RUN)                   | FMEE           | 10:50         |
+| Air Austral | REU975          | Roland Garros (RUN)            | FMEE             | Charles de Gaulle/Roissy (CDG)        | LFPG           | 11:15         |
 
 </details>
 
@@ -71,6 +75,7 @@
 | Air Canada | ACA823          | Barcelona Int'l (BCN)                     | LEBL             | Montreal-Trudeau (YUL)        | CYUL           | 7:45          |
 | Air Canada | ACA853          | London Heathrow (LHR)                     | EGLL             | Toronto Pearson Int'l (YYZ)   | CYYZ           | 7:35          |
 | Air Canada | ACA857          | London Heathrow (LHR)                     | EGLL             | Toronto Pearson Int'l (YYZ)   | CYYZ           | 7:25          |
+| Air Canada | ACA860          | Vancouver Int'l (YVR)                     | CYVR             | London Heathrow (LHR)         | EGLL           | 8:21          |
 | Air Canada | ACA861          | London Heathrow (LHR)                     | EGLL             | Vancouver Int'l (YVR)         | CYVR           | 9:25          |
 | Air Canada | ACA873          | Charles de Gaulle/Roissy (CDG)            | LFPG             | Toronto Pearson Int'l (YYZ)   | CYYZ           | 7:55          |
 | Air Canada | ACA875          | Charles de Gaulle/Roissy (CDG)            | LFPG             | Montreal-Trudeau (YUL)        | CYUL           | 7:15          |
@@ -80,6 +85,7 @@
 | Air Canada | ACA899          | Athens Int'l, Eleftherios Venizelos (ATH) | LGAV             | Montreal-Trudeau (YUL)        | CYUL           | 9:45          |
 | Air Canada | ACA904          | Montreal-Trudeau (YUL)                    | CYUL             | Leonardo da Vinci Int'l (FCO) | LIRF           | 7:57          |
 | Air Canada | ACA905          | Leonardo da Vinci Int'l (FCO)             | LIRF             | Montreal-Trudeau (YUL)        | CYUL           | 8:40          |
+| Air Canada | ACA907          | Leonardo da Vinci Int'l (FCO)             | LIRF             | Toronto Pearson Int'l (YYZ)   | CYYZ           | 9:15          |
 
 </details>
 
@@ -89,6 +95,7 @@
 | Airline   | Flight Number   | Departure                      | Departure ICAO   | Arrival                        | Arrival ICAO   | Flight Time   |
 |:----------|:----------------|:-------------------------------|:-----------------|:-------------------------------|:---------------|:--------------|
 | Air China | CCA817          | Beijing Capital Int'l (PEK)    | ZBAA             | Washington Dulles Intl (IAD)   | KIAD           | 14:45         |
+| Air China | CCA818          | Los Angeles Intl (LAX)         | KLAX             | Beijing Capital Int'l (PEK)    | ZBAA           | 15:05         |
 | Air China | CCA933          | Beijing Capital Int'l (PEK)    | ZBAA             | Charles de Gaulle/Roissy (CDG) | LFPG           | 10:37         |
 | Air China | CCA934          | Charles de Gaulle/Roissy (CDG) | LFPG             | Beijing Capital Int'l (PEK)    | ZBAA           | 9:15          |
 | Air China | CCA939          | Beijing Capital Int'l (PEK)    | ZBAA             | Leonardo da Vinci Int'l (FCO)  | LIRF           | 10:06         |
@@ -97,11 +104,13 @@
 | Air China | CCA984          | Los Angeles Intl (LAX)         | KLAX             | Beijing Capital Int'l (PEK)    | ZBAA           | 15:05         |
 | Air China | CCA985          | Beijing Capital Int'l (PEK)    | ZBAA             | San Francisco Int'l (SFO)      | KSFO           | 11:15         |
 | Air China | CCA986          | San Francisco Int'l (SFO)      | KSFO             | Beijing Capital Int'l (PEK)    | ZBAA           | 12:37         |
+| Air China | CCA987          | Beijing Capital Int'l (PEK)    | ZBAA             | Los Angeles Intl (LAX)         | KLAX           | 12:22         |
 | Air China | CCA997          | Shenyang Taoxian Int'l (SHE)   | ZYTX             | Vancouver Int'l (YVR)          | CYVR           | 9:16          |
 | Air China | CCA998          | Vancouver Int'l (YVR)          | CYVR             | Shenyang Taoxian Int'l (SHE)   | ZYTX           | 9:38          |
 | Air China | CCA1309         | Beijing Capital Int'l (PEK)    | ZBAA             | Guangzhou Baiyun Int'l (CAN)   | ZGGG           | 2:48          |
 | Air China | CCA1332         | Shenzhen Bao'an Int'l (SZX)    | ZGSZ             | Beijing Capital Int'l (PEK)    | ZBAA           | 2:43          |
 | Air China | CCA4183         | Chengdu Shuangliu Int'l (CTU)  | ZUUU             | Beijing Capital Int'l (PEK)    | ZBAA           | 2:16          |
+| Air China | CCA4369         | Urumqi Diwopu Int'l (URC)      | ZWWW             | Guangzhou Baiyun Int'l (CAN)   | ZGGG           | 4:45          |
 | Air China | CCA9672         | Urumqi Diwopu Int'l (URC)      | ZWWW             | Beijing Capital Int'l (PEK)    | ZBAA           | 3:11          |
 
 </details>
@@ -128,6 +137,7 @@
 | Air France | AFR162          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Tokyo Int'l (HND)                | RJTT           | 12:49         |
 | Air France | AFR163          | Tokyo Int'l (HND)                | RJTT                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 14:21         |
 | Air France | AFR198          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 11:50         |
+| Air France | AFR199          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 11:55         |
 | Air France | AFR245          | Narita Int'l (NRT)               | RJAA                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 14:12         |
 | Air France | AFR246          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Narita Int'l (NRT)               | RJAA           | 12:53         |
 | Air France | AFR256          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Singapore Changi (SIN)           | WSSS           | 12:36         |
@@ -135,6 +145,7 @@
 | Air France | AFR264          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Incheon Int'l (ICN)              | RKSI           | 11:18         |
 | Air France | AFR267          | Incheon Int'l (ICN)              | RKSI                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 13:06         |
 | Air France | AFR274          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Tokyo Int'l (HND)                | RJTT           | 13:10         |
+| Air France | AFR291          | Kansai Int'l (KIX)               | RJBB                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 14:35         |
 | Air France | AFR292          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Kansai Int'l (KIX)               | RJBB           | 12:21         |
 | Air France | AFR293          | Tokyo Int'l (HND)                | RJTT                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 14:35         |
 | Air France | AFR345          | Montreal-Trudeau (YUL)           | CYUL                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 6:41          |
@@ -158,6 +169,7 @@
 | Air France | AFR702          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Port Bouet (ABJ)                 | DIAP           | 5:47          |
 | Air France | AFR703          | Port Bouet (ABJ)                 | DIAP                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 5:58          |
 | Air France | AFR710          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Blaise Diagne (DSS)              | GOBD           | 5:18          |
+| Air France | AFR711          | Blaise Diagne (DSS)              | GOBD                    | Charles de Gaulle/Roissy (CDG)   | LFPG           | 4:57          |
 | Air France | AFR718          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Blaise Diagne (DSS)              | GOBD           | 4:57          |
 | Air France | AFR758          | Charles de Gaulle/Roissy (CDG)   | LFPG                    | Pôle Caraïbes (PTP)              | TFFR           | 8:20          |
 | Air France | AFR770          | Paris Orly (ORY)                 | LFPO                    | Pôle Caraïbes (PTP)              | TFFR           | 8:23          |
@@ -182,6 +194,7 @@
 | Air India | AIC106          | Newark Liberty Intl (EWR)      | KEWR             | Indira Gandhi Int'l (DEL)      | VIDP           | 12:45         |
 | Air India | AIC112          | London Heathrow (LHR)          | EGLL             | Indira Gandhi Int'l (DEL)      | VIDP           | 7:24          |
 | Air India | AIC116          | John F Kennedy Intl (JFK)      | KJFK             | Chatrapati Shivaji Int'l (BOM) | VABB           | 14:09         |
+| Air India | AIC119          | Chatrapati Shivaji Int'l (BOM) | VABB             | John F Kennedy Intl (JFK)      | KJFK           | 13:48         |
 | Air India | AIC126          | Chicago O'Hare Intl (ORD)      | KORD             | Indira Gandhi Int'l (DEL)      | VIDP           | 13:15         |
 | Air India | AIC127          | Indira Gandhi Int'l (DEL)      | VIDP             | Chicago O'Hare Intl (ORD)      | KORD           | 14:55         |
 | Air India | AIC128          | London Heathrow (LHR)          | EGLL             | Chatrapati Shivaji Int'l (BOM) | VABB           | 8:25          |
@@ -193,6 +206,7 @@
 | Air India | AIC187          | Indira Gandhi Int'l (DEL)      | VIDP             | Toronto Pearson Int'l (YYZ)    | CYYZ           | 14:18         |
 | Air India | AIC188          | Toronto Pearson Int'l (YYZ)    | CYYZ             | Indira Gandhi Int'l (DEL)      | VIDP           | 13:07         |
 | Air India | AIC191          | Chatrapati Shivaji Int'l (BOM) | VABB             | Newark Liberty Intl (EWR)      | KEWR           | 13:43         |
+| Air India | AIC537          | Indira Gandhi Int'l (DEL)      | VIDP             | Chennai Int'l (MAA)            | VOMM           | 2:35          |
 | Air India | AIC538          | Chennai Int'l (MAA)            | VOMM             | Indira Gandhi Int'l (DEL)      | VIDP           | 2:25          |
 | Air India | AIC544          | Indira Gandhi Int'l (DEL)      | VIDP             | Rajiv Gandhi Int'l (HYD)       | VOHS           | 1:50          |
 | Air India | AIC816          | Chatrapati Shivaji Int'l (BOM) | VABB             | Indira Gandhi Int'l (DEL)      | VIDP           | 1:13          |
@@ -204,10 +218,12 @@
 
 | Airline         | Flight Number   | Departure                  | Departure ICAO   | Arrival                    | Arrival ICAO   | Flight Time   |
 |:----------------|:----------------|:---------------------------|:-----------------|:---------------------------|:---------------|:--------------|
+| Air New Zealand | ANZ3            | Los Angeles Intl (LAX)     | KLAX             | Auckland (AKL)             | NZAA           | 12:01         |
 | Air New Zealand | ANZ4            | Auckland (AKL)             | NZAA             | Los Angeles Intl (LAX)     | KLAX           | 11:34         |
 | Air New Zealand | ANZ5            | Los Angeles Intl (LAX)     | KLAX             | Auckland (AKL)             | NZAA           | 11:47         |
 | Air New Zealand | ANZ6            | Auckland (AKL)             | NZAA             | Los Angeles Intl (LAX)     | KLAX           | 11:43         |
 | Air New Zealand | ANZ7            | San Francisco Int'l (SFO)  | KSFO             | Auckland (AKL)             | NZAA           | 11:48         |
+| Air New Zealand | ANZ8            | Auckland (AKL)             | NZAA             | San Francisco Int'l (SFO)  | KSFO           | 11:14         |
 | Air New Zealand | ANZ28           | Auckland (AKL)             | NZAA             | Houston Bush Int'ctl (IAH) | KIAH           | 13:09         |
 | Air New Zealand | ANZ29           | Houston Bush Int'ctl (IAH) | KIAH             | Auckland (AKL)             | NZAA           | 13:01         |
 | Air New Zealand | ANZ65           | Ngurah Rai/Bali Intl (DPS) | WADD             | Auckland (AKL)             | NZAA           | 6:33          |
@@ -220,21 +236,22 @@
 <details>
 <summary>All Nippon Airways</summary>
 
-| Airline            | Flight Number   | Departure                 | Departure ICAO   | Arrival                   | Arrival ICAO   | Flight Time   |
-|:-------------------|:----------------|:--------------------------|:-----------------|:--------------------------|:---------------|:--------------|
-| All Nippon Airways | ANA7            | San Francisco Int'l (SFO) | KSFO             | Narita Int'l (NRT)        | RJAA           | 9:51          |
-| All Nippon Airways | ANA8            | Narita Int'l (NRT)        | RJAA             | San Francisco Int'l (SFO) | KSFO           | 8:42          |
-| All Nippon Airways | ANA11           | Chicago O'Hare Intl (ORD) | KORD             | Narita Int'l (NRT)        | RJAA           | 11:24         |
-| All Nippon Airways | ANA12           | Narita Int'l (NRT)        | RJAA             | Chicago O'Hare Intl (ORD) | KORD           | 10:43         |
-| All Nippon Airways | ANA107          | San Francisco Int'l (SFO) | KSFO             | Tokyo Int'l (HND)         | RJTT           | 9:34          |
-| All Nippon Airways | ANA108          | Tokyo Int'l (HND)         | RJTT             | San Francisco Int'l (SFO) | KSFO           | 9:50          |
-| All Nippon Airways | ANA109          | John F Kennedy Intl (JFK) | KJFK             | Tokyo Int'l (HND)         | RJTT           | 12:30         |
-| All Nippon Airways | ANA110          | Tokyo Int'l (HND)         | RJTT             | John F Kennedy Intl (JFK) | KJFK           | 12:40         |
-| All Nippon Airways | ANA112          | Tokyo Int'l (HND)         | RJTT             | Chicago O'Hare Intl (ORD) | KORD           | 10:59         |
-| All Nippon Airways | ANA159          | John F Kennedy Intl (JFK) | KJFK             | Tokyo Int'l (HND)         | RJTT           | 13:35         |
-| All Nippon Airways | ANA160          | Tokyo Int'l (HND)         | RJTT             | John F Kennedy Intl (JFK) | KJFK           | 11:38         |
-| All Nippon Airways | ANA211          | Tokyo Int'l (HND)         | RJTT             | London Heathrow (LHR)     | EGLL           | 14:05         |
-| All Nippon Airways | ANA212          | London Heathrow (LHR)     | EGLL             | Tokyo Int'l (HND)         | RJTT           | 13:55         |
+| Airline            | Flight Number   | Departure                 | Departure ICAO   | Arrival                     | Arrival ICAO   | Flight Time   |
+|:-------------------|:----------------|:--------------------------|:-----------------|:----------------------------|:---------------|:--------------|
+| All Nippon Airways | ANA7            | San Francisco Int'l (SFO) | KSFO             | Narita Int'l (NRT)          | RJAA           | 9:51          |
+| All Nippon Airways | ANA8            | Narita Int'l (NRT)        | RJAA             | San Francisco Int'l (SFO)   | KSFO           | 8:42          |
+| All Nippon Airways | ANA11           | Chicago O'Hare Intl (ORD) | KORD             | Narita Int'l (NRT)          | RJAA           | 11:24         |
+| All Nippon Airways | ANA12           | Narita Int'l (NRT)        | RJAA             | Chicago O'Hare Intl (ORD)   | KORD           | 10:43         |
+| All Nippon Airways | ANA107          | San Francisco Int'l (SFO) | KSFO             | Tokyo Int'l (HND)           | RJTT           | 9:34          |
+| All Nippon Airways | ANA108          | Tokyo Int'l (HND)         | RJTT             | San Francisco Int'l (SFO)   | KSFO           | 9:50          |
+| All Nippon Airways | ANA109          | John F Kennedy Intl (JFK) | KJFK             | Tokyo Int'l (HND)           | RJTT           | 12:30         |
+| All Nippon Airways | ANA110          | Tokyo Int'l (HND)         | RJTT             | John F Kennedy Intl (JFK)   | KJFK           | 12:40         |
+| All Nippon Airways | ANA112          | Tokyo Int'l (HND)         | RJTT             | Chicago O'Hare Intl (ORD)   | KORD           | 10:59         |
+| All Nippon Airways | ANA159          | John F Kennedy Intl (JFK) | KJFK             | Tokyo Int'l (HND)           | RJTT           | 13:35         |
+| All Nippon Airways | ANA160          | Tokyo Int'l (HND)         | RJTT             | John F Kennedy Intl (JFK)   | KJFK           | 11:38         |
+| All Nippon Airways | ANA211          | Tokyo Int'l (HND)         | RJTT             | London Heathrow (LHR)       | EGLL           | 14:05         |
+| All Nippon Airways | ANA212          | London Heathrow (LHR)     | EGLL             | Tokyo Int'l (HND)           | RJTT           | 13:55         |
+| All Nippon Airways | ANA963          | Tokyo Int'l (HND)         | RJTT             | Beijing Capital Int'l (PEK) | ZBAA           | 2:52          |
 
 </details>
 
@@ -281,6 +298,8 @@
 | British Airways | BAW173          | London Heathrow (LHR)     | EGLL             | John F Kennedy Intl (JFK)  | KJFK           | 7:14          |
 | British Airways | BAW177          | London Heathrow (LHR)     | EGLL             | John F Kennedy Intl (JFK)  | KJFK           | 7:22          |
 | British Airways | BAW179          | London Heathrow (LHR)     | EGLL             | John F Kennedy Intl (JFK)  | KJFK           | 7:19          |
+| British Airways | BAW185          | London Heathrow (LHR)     | EGLL             | Newark Liberty Intl (EWR)  | KEWR           | 7:18          |
+| British Airways | BAW195          | London Heathrow (LHR)     | EGLL             | Houston Bush Int'ctl (IAH) | KIAH           | 9:39          |
 | British Airways | BAW197          | London Heathrow (LHR)     | EGLL             | Houston Bush Int'ctl (IAH) | KIAH           | 9:34          |
 | British Airways | BAW281          | London Heathrow (LHR)     | EGLL             | Los Angeles Intl (LAX)     | KLAX           | 10:54         |
 | British Airways | BAW282          | Los Angeles Intl (LAX)    | KLAX             | London Heathrow (LHR)      | EGLL           | 8:49          |
@@ -298,7 +317,9 @@
 |:-----------------------|:----------------|:-------------------------------|:-----------------|:-------------------------------|:---------------|:--------------|
 | Cathay Pacific Airways | CPA100          | Sydney (SYD)                   | YSSY             | Hong Kong Int'l (HKG)          | VHHH           | 8:51          |
 | Cathay Pacific Airways | CPA101          | Hong Kong Int'l (HKG)          | VHHH             | Sydney (SYD)                   | YSSY           | 8:28          |
+| Cathay Pacific Airways | CPA104          | Melbourne Tullamarine (MEL)    | YMML             | Hong Kong Int'l (HKG)          | VHHH           | 8:30          |
 | Cathay Pacific Airways | CPA105          | Hong Kong Int'l (HKG)          | VHHH             | Melbourne Tullamarine (MEL)    | YMML           | 8:28          |
+| Cathay Pacific Airways | CPA135          | Hong Kong Int'l (HKG)          | VHHH             | Melbourne Tullamarine (MEL)    | YMML           | 8:27          |
 | Cathay Pacific Airways | CPA156          | Brisbane (BNE)                 | YBBN             | Hong Kong Int'l (HKG)          | VHHH           | 8:01          |
 | Cathay Pacific Airways | CPA157          | Hong Kong Int'l (HKG)          | VHHH             | Brisbane (BNE)                 | YBBN           | 7:52          |
 | Cathay Pacific Airways | CPA163          | Hong Kong Int'l (HKG)          | VHHH             | Melbourne Tullamarine (MEL)    | YMML           | 8:55          |
@@ -315,6 +336,7 @@
 | Cathay Pacific Airways | CPA260          | Charles de Gaulle/Roissy (CDG) | LFPG             | Hong Kong Int'l (HKG)          | VHHH           | 10:30         |
 | Cathay Pacific Airways | CPA261          | Hong Kong Int'l (HKG)          | VHHH             | Charles de Gaulle/Roissy (CDG) | LFPG           | 13:02         |
 | Cathay Pacific Airways | CPA331          | Beijing Capital Int'l (PEK)    | ZBAA             | Hong Kong Int'l (HKG)          | VHHH           | 3:01          |
+| Cathay Pacific Airways | CPA369          | Shanghai Pudong Int'l (PVG)    | ZSPD             | Hong Kong Int'l (HKG)          | VHHH           | 2:06          |
 | Cathay Pacific Airways | CPA542          | Hong Kong Int'l (HKG)          | VHHH             | Tokyo Int'l (HND)              | RJTT           | 4:07          |
 | Cathay Pacific Airways | CPA549          | Tokyo Int'l (HND)              | RJTT             | Hong Kong Int'l (HKG)          | VHHH           | 3:46          |
 | Cathay Pacific Airways | CPA583          | New Chitose (CTS)              | RJCC             | Hong Kong Int'l (HKG)          | VHHH           | 4:36          |
@@ -326,6 +348,7 @@
 | Cathay Pacific Airways | CPA698          | Indira Gandhi Int'l (DEL)      | VIDP             | Hong Kong Int'l (HKG)          | VHHH           | 4:53          |
 | Cathay Pacific Airways | CPA731          | Hong Kong Int'l (HKG)          | VHHH             | Dubai Int'l (DXB)              | OMDB           | 7:33          |
 | Cathay Pacific Airways | CPA738          | Dubai Int'l (DXB)              | OMDB             | Hong Kong Int'l (HKG)          | VHHH           | 7:14          |
+| Cathay Pacific Airways | CPA810          | Hong Kong Int'l (HKG)          | VHHH             | Vancouver Int'l (YVR)          | CYVR           | 11:27         |
 | Cathay Pacific Airways | CPA830          | Hong Kong Int'l (HKG)          | VHHH             | John F Kennedy Intl (JFK)      | KJFK           | 14:58         |
 | Cathay Pacific Airways | CPA831          | John F Kennedy Intl (JFK)      | KJFK             | Hong Kong Int'l (HKG)          | VHHH           | 16:25         |
 | Cathay Pacific Airways | CPA865          | Vancouver Int'l (YVR)          | CYVR             | Hong Kong Int'l (HKG)          | VHHH           | 12:20         |
@@ -333,6 +356,7 @@
 | Cathay Pacific Airways | CPA881          | Los Angeles Intl (LAX)         | KLAX             | Hong Kong Int'l (HKG)          | VHHH           | 13:28         |
 | Cathay Pacific Airways | CPA882          | Hong Kong Int'l (HKG)          | VHHH             | Los Angeles Intl (LAX)         | KLAX           | 12:23         |
 | Cathay Pacific Airways | CPA883          | Los Angeles Intl (LAX)         | KLAX             | Hong Kong Int'l (HKG)          | VHHH           | 13:28         |
+| Cathay Pacific Airways | CPA884          | Hong Kong Int'l (HKG)          | VHHH             | Los Angeles Intl (LAX)         | KLAX           | 12:44         |
 | Cathay Pacific Airways | CPA888          | Hong Kong Int'l (HKG)          | VHHH             | Vancouver Int'l (YVR)          | CYVR           | 11:42         |
 
 </details>
@@ -377,12 +401,18 @@
 | China Southern Airlines | CSN328          | Los Angeles Intl (LAX)                     | KLAX             | Guangzhou Baiyun Int'l (CAN)               | ZGGG           | 13:50         |
 | China Southern Airlines | CSN600          | John F Kennedy Intl (JFK)                  | KJFK             | Guangzhou Baiyun Int'l (CAN)               | ZGGG           | 14:45         |
 | China Southern Airlines | CSN657          | Guangzhou Baiyun Int'l (CAN)               | ZGGG             | San Francisco Int'l (SFO)                  | KSFO           | 12:05         |
+| China Southern Airlines | CSN658          | San Francisco Int'l (SFO)                  | KSFO             | Guangzhou Baiyun Int'l (CAN)               | ZGGG           | 15:17         |
 | China Southern Airlines | CSN660          | San Francisco Int'l (SFO)                  | KSFO             | Wuhan Tianhe (WUH)                         | ZHHH           | 14:25         |
 | China Southern Airlines | CSN3100         | Beijing Daxing International Airport (PKX) | ZBAD             | Guangzhou Baiyun Int'l (CAN)               | ZGGG           | 2:37          |
 | China Southern Airlines | CSN3111         | Guangzhou Baiyun Int'l (CAN)               | ZGGG             | Beijing Daxing International Airport (PKX) | ZBAD           | 2:35          |
 | China Southern Airlines | CSN3532         | Shanghai Hongqiao Int'l (SHA)              | ZSSS             | Guangzhou Baiyun Int'l (CAN)               | ZGGG           | 1:50          |
+| China Southern Airlines | CSN3547         | Guangzhou Baiyun Int'l (CAN)               | ZGGG             | Shanghai Hongqiao Int'l (SHA)              | ZSSS           | 1:50          |
+| China Southern Airlines | CSN6164         | Urumqi Diwopu Int'l (URC)                  | ZWWW             | Guangzhou Baiyun Int'l (CAN)               | ZGGG           | 4:45          |
 | China Southern Airlines | CSN6881         | Urumqi Diwopu Int'l (URC)                  | ZWWW             | Guangzhou Baiyun Int'l (CAN)               | ZGGG           | 4:44          |
+| China Southern Airlines | CSN6910         | Beijing Daxing International Airport (PKX) | ZBAD             | Urumqi Diwopu Int'l (URC)                  | ZWWW           | 3:51          |
+| China Southern Airlines | CSN6982         | Shanghai Hongqiao Int'l (SHA)              | ZSSS             | Urumqi Diwopu Int'l (URC)                  | ZWWW           | 4:21          |
 | China Southern Airlines | CSN6997         | Urumqi Diwopu Int'l (URC)                  | ZWWW             | Shanghai Hongqiao Int'l (SHA)              | ZSSS           | 3:57          |
+| China Southern Airlines | CSN8211         | Guangzhou Baiyun Int'l (CAN)               | ZGGG             | Shanghai Pudong Int'l (PVG)                | ZSPD           | 1:50          |
 
 </details>
 
@@ -403,6 +433,7 @@
 | EVA Air   | EVA16           | Taiwan Taoyuan Int'l (TPE)       | RCTP             | Los Angeles Intl (LAX)           | KLAX           | 11:44         |
 | EVA Air   | EVA17           | San Francisco Int'l (SFO)        | KSFO             | Taiwan Taoyuan Int'l (TPE)       | RCTP           | 12:03         |
 | EVA Air   | EVA18           | Taiwan Taoyuan Int'l (TPE)       | RCTP             | San Francisco Int'l (SFO)        | KSFO           | 11:10         |
+| EVA Air   | EVA23           | Seattle-Tacoma Intl (SEA)        | KSEA             | Taiwan Taoyuan Int'l (TPE)       | RCTP           | 11:40         |
 | EVA Air   | EVA24           | Taiwan Taoyuan Int'l (TPE)       | RCTP             | Seattle-Tacoma Intl (SEA)        | KSEA           | 10:44         |
 | EVA Air   | EVA27           | San Francisco Int'l (SFO)        | KSFO             | Taiwan Taoyuan Int'l (TPE)       | RCTP           | 11:56         |
 | EVA Air   | EVA28           | Taiwan Taoyuan Int'l (TPE)       | RCTP             | San Francisco Int'l (SFO)        | KSFO           | 11:10         |
@@ -432,6 +463,7 @@
 | Egyptair  | MSR786          | Frankfurt Int'l (FRA)       | EDDF             | Cairo Int'l (CAI)           | HECA           | 3:40          |
 | Egyptair  | MSR985          | Cairo Int'l (CAI)           | HECA             | John F Kennedy Intl (JFK)   | KJFK           | 11:20         |
 | Egyptair  | MSR986          | John F Kennedy Intl (JFK)   | KJFK             | Cairo Int'l (CAI)           | HECA           | 10:22         |
+| Egyptair  | MSR995          | Cairo Int'l (CAI)           | HECA             | Toronto Pearson Int'l (YYZ) | CYYZ           | 10:28         |
 | Egyptair  | MSR996          | Toronto Pearson Int'l (YYZ) | CYYZ             | Cairo Int'l (CAI)           | HECA           | 10:00         |
 | Egyptair  | MSR1995         | Cairo Int'l (CAI)           | HECA             | Toronto Pearson Int'l (YYZ) | CYYZ           | 11:12         |
 
@@ -453,9 +485,11 @@
 | Emirates Airlines | UAE48           | Frankfurt Int'l (FRA)                             | EDDF             | Dubai Int'l (DXB)                                 | OMDB           | 5:49          |
 | Emirates Airlines | UAE57           | Dubai Int'l (DXB)                                 | OMDB             | Dusseldorf Int'l (DUS)                            | EDDL           | 5:59          |
 | Emirates Airlines | UAE58           | Dusseldorf Int'l (DUS)                            | EDDL             | Dubai Int'l (DXB)                                 | OMDB           | 5:44          |
+| Emirates Airlines | UAE59           | Dubai Int'l (DXB)                                 | OMDB             | Hamburg (HAM)                                     | EDDH           | 6:23          |
 | Emirates Airlines | UAE60           | Hamburg (HAM)                                     | EDDH             | Dubai Int'l (DXB)                                 | OMDB           | 5:31          |
 | Emirates Airlines | UAE61           | Dubai Int'l (DXB)                                 | OMDB             | Hamburg (HAM)                                     | EDDH           | 6:24          |
 | Emirates Airlines | UAE62           | Hamburg (HAM)                                     | EDDH             | Dubai Int'l (DXB)                                 | OMDB           | 5:40          |
+| Emirates Airlines | UAE65           | Dubai Int'l (DXB)                                 | OMDB             | London Stansted (STN)                             | EGSS           | 6:58          |
 | Emirates Airlines | UAE66           | London Stansted (STN)                             | EGSS             | Dubai Int'l (DXB)                                 | OMDB           | 6:07          |
 | Emirates Airlines | UAE67           | Dubai Int'l (DXB)                                 | OMDB             | London Stansted (STN)                             | EGSS           | 6:58          |
 | Emirates Airlines | UAE68           | London Stansted (STN)                             | EGSS             | Dubai Int'l (DXB)                                 | OMDB           | 6:10          |
@@ -551,6 +585,7 @@
 | Emirates Airlines | UAE517          | Indira Gandhi Int'l (DEL)                         | VIDP             | Dubai Int'l (DXB)                                 | OMDB           | 2:58          |
 | Emirates Airlines | UAE522          | Dubai Int'l (DXB)                                 | OMDB             | Thiruvananthapuram Int'l (TRV)                    | VOTV           | 3:54          |
 | Emirates Airlines | UAE524          | Dubai Int'l (DXB)                                 | OMDB             | Rajiv Gandhi Int'l (HYD)                          | VOHS           | 3:21          |
+| Emirates Airlines | UAE528          | Dubai Int'l (DXB)                                 | OMDB             | Rajiv Gandhi Int'l (HYD)                          | VOHS           | 3:25          |
 | Emirates Airlines | UAE529          | Rajiv Gandhi Int'l (HYD)                          | VOHS             | Dubai Int'l (DXB)                                 | OMDB           | 3:09          |
 | Emirates Airlines | UAE532          | Dubai Int'l (DXB)                                 | OMDB             | Cochin Int'l (COK)                                | VOCI           | 3:52          |
 | Emirates Airlines | UAE542          | Dubai Int'l (DXB)                                 | OMDB             | Chennai Int'l (MAA)                               | VOMM           | 3:51          |
@@ -563,8 +598,10 @@
 | Emirates Airlines | UAE583          | Shahjalal International Airport (DAC)             | VGHS             | Dubai Int'l (DXB)                                 | OMDB           | 3:58          |
 | Emirates Airlines | UAE584          | Dubai Int'l (DXB)                                 | OMDB             | Shahjalal International Airport (DAC)             | VGHS           | 4:21          |
 | Emirates Airlines | UAE585          | Shahjalal International Airport (DAC)             | VGHS             | Dubai Int'l (DXB)                                 | OMDB           | 4:04          |
+| Emirates Airlines | UAE586          | Dubai Int'l (DXB)                                 | OMDB             | Shahjalal International Airport (DAC)             | VGHS           | 4:36          |
 | Emirates Airlines | UAE587          | Shahjalal International Airport (DAC)             | VGHS             | Dubai Int'l (DXB)                                 | OMDB           | 4:14          |
 | Emirates Airlines | UAE607          | Jinnah Int'l (KHI)                                | OPKC             | Dubai Int'l (DXB)                                 | OMDB           | 1:41          |
+| Emirates Airlines | UAE608          | Dubai Int'l (DXB)                                 | OMDB             | Jinnah Int'l (KHI)                                | OPKC           | 1:49          |
 | Emirates Airlines | UAE618          | Dubai Int'l (DXB)                                 | OMDB             | Sialkot Int'l (SKT)                               | OPST           | 2:55          |
 | Emirates Airlines | UAE619          | Sialkot Int'l (SKT)                               | OPST             | Dubai Int'l (DXB)                                 | OMDB           | 2:48          |
 | Emirates Airlines | UAE648          | Dubai Int'l (DXB)                                 | OMDB             | Bandaranaike Int'l (CMB)                          | VCBI           | 4:17          |
@@ -592,6 +629,7 @@
 | Emirates Airlines | UAE788          | Kotoka Int'l (ACC)                                | DGAA             | Dubai Int'l (DXB)                                 | OMDB           | 8:33          |
 | Emirates Airlines | UAE793          | Dubai Int'l (DXB)                                 | OMDB             | Quatro de Fevereiro (LAD)                         | FNLU           | 7:18          |
 | Emirates Airlines | UAE795          | Blaise Diagne (DSS)                               | GOBD             | Dubai Int'l (DXB)                                 | OMDB           | 8:57          |
+| Emirates Airlines | UAE795          | Dubai Int'l (DXB)                                 | OMDB             | Conakry Int'l (CKY)                               | GUCY           | 9:50          |
 | Emirates Airlines | UAE807          | Dubai Int'l (DXB)                                 | OMDB             | Prince Mohammad Bin Abdulaziz (MED)               | OEMA           | 2:19          |
 | Emirates Airlines | UAE809          | Dubai Int'l (DXB)                                 | OMDB             | Prince Mohammad Bin Abdulaziz (MED)               | OEMA           | 2:15          |
 | Emirates Airlines | UAE810          | Prince Mohammad Bin Abdulaziz (MED)               | OEMA             | Dubai Int'l (DXB)                                 | OMDB           | 2:20          |
@@ -605,6 +643,7 @@
 | Emirates Airlines | UAE876          | Kuwait Int'l (KWI)                                | OKKK             | Dubai Int'l (DXB)                                 | OMDB           | 1:30          |
 | Emirates Airlines | UAE905          | Dubai Int'l (DXB)                                 | OMDB             | Queen Alia Int'l (AMM)                            | OJAI           | 2:37          |
 | Emirates Airlines | UAE922          | Cairo Int'l (CAI)                                 | HECA             | Dubai Int'l (DXB)                                 | OMDB           | 3:05          |
+| Emirates Airlines | UAE942          | Baghdad Int'l (BGW)                               | ORBI             | Dubai Int'l (DXB)                                 | OMDB           | 2:03          |
 | Emirates Airlines | UAE953          | Dubai Int'l (DXB)                                 | OMDB             | Beirut Air Base/Rafic Hariri Int'l (BEY)          | OLBA           | 3:36          |
 | Emirates Airlines | UAE954          | Beirut Air Base/Rafic Hariri Int'l (BEY)          | OLBA             | Dubai Int'l (DXB)                                 | OMDB           | 3:47          |
 | Emirates Airlines | UAE958          | Beirut Air Base/Rafic Hariri Int'l (BEY)          | OLBA             | Dubai Int'l (DXB)                                 | OMDB           | 3:51          |
@@ -629,21 +668,24 @@
 <details>
 <summary>Etihad Airways</summary>
 
-| Airline        | Flight Number   | Departure                     | Departure ICAO   | Arrival                     | Arrival ICAO   | Flight Time   |
-|:---------------|:----------------|:------------------------------|:-----------------|:----------------------------|:---------------|:--------------|
-| Etihad Airways | ETD46           | Dublin Int'l (DUB)            | EIDW             | Abu Dhabi Int'l (AUH)       | OMAA           | 6:49          |
-| Etihad Airways | ETD86           | Leonardo da Vinci Int'l (FCO) | LIRF             | Abu Dhabi Int'l (AUH)       | OMAA           | 5:39          |
-| Etihad Airways | ETD140          | Toronto Pearson Int'l (YYZ)   | CYYZ             | Abu Dhabi Int'l (AUH)       | OMAA           | 12:28         |
-| Etihad Airways | ETD141          | Abu Dhabi Int'l (AUH)         | OMAA             | Toronto Pearson Int'l (YYZ) | CYYZ           | 13:27         |
-| Etihad Airways | ETD218          | Abu Dhabi Int'l (AUH)         | OMAA             | Indira Gandhi Int'l (DEL)   | VIDP           | 3:05          |
-| Etihad Airways | ETD241          | Abu Dhabi Int'l (AUH)         | OMAA             | Allama Iqbal Int'l (LHE)    | OPLA           | 2:51          |
-| Etihad Airways | ETD327          | Abu Dhabi Int'l (AUH)         | OMAA             | King Fahd Int'l (DMM)       | OEDF           | 0:50          |
-| Etihad Airways | ETD423          | Manila Int'l (MNL)            | RPLL             | Abu Dhabi Int'l (AUH)       | OMAA           | 7:44          |
-| Etihad Airways | ETD431          | Phuket Int'l (HKT)            | VTSP             | Abu Dhabi Int'l (AUH)       | OMAA           | 5:31          |
-| Etihad Airways | ETD454          | Abu Dhabi Int'l (AUH)         | OMAA             | Sydney (SYD)                | YSSY           | 13:19         |
-| Etihad Airways | ETD455          | Sydney (SYD)                  | YSSY             | Abu Dhabi Int'l (AUH)       | OMAA           | 13:33         |
-| Etihad Airways | ETD460          | Abu Dhabi Int'l (AUH)         | OMAA             | Melbourne Tullamarine (MEL) | YMML           | 12:55         |
-| Etihad Airways | ETD461          | Melbourne Tullamarine (MEL)   | YMML             | Abu Dhabi Int'l (AUH)       | OMAA           | 13:20         |
+| Airline        | Flight Number   | Departure                     | Departure ICAO   | Arrival                       | Arrival ICAO   | Flight Time   |
+|:---------------|:----------------|:------------------------------|:-----------------|:------------------------------|:---------------|:--------------|
+| Etihad Airways | ETD46           | Dublin Int'l (DUB)            | EIDW             | Abu Dhabi Int'l (AUH)         | OMAA           | 6:49          |
+| Etihad Airways | ETD83           | Abu Dhabi Int'l (AUH)         | OMAA             | Leonardo da Vinci Int'l (FCO) | LIRF           | 5:34          |
+| Etihad Airways | ETD86           | Leonardo da Vinci Int'l (FCO) | LIRF             | Abu Dhabi Int'l (AUH)         | OMAA           | 5:39          |
+| Etihad Airways | ETD140          | Toronto Pearson Int'l (YYZ)   | CYYZ             | Abu Dhabi Int'l (AUH)         | OMAA           | 12:28         |
+| Etihad Airways | ETD141          | Abu Dhabi Int'l (AUH)         | OMAA             | Toronto Pearson Int'l (YYZ)   | CYYZ           | 13:27         |
+| Etihad Airways | ETD218          | Abu Dhabi Int'l (AUH)         | OMAA             | Indira Gandhi Int'l (DEL)     | VIDP           | 3:05          |
+| Etihad Airways | ETD224          | Abu Dhabi Int'l (AUH)         | OMAA             | Indira Gandhi Int'l (DEL)     | VIDP           | 3:07          |
+| Etihad Airways | ETD241          | Abu Dhabi Int'l (AUH)         | OMAA             | Allama Iqbal Int'l (LHE)      | OPLA           | 2:51          |
+| Etihad Airways | ETD327          | Abu Dhabi Int'l (AUH)         | OMAA             | King Fahd Int'l (DMM)         | OEDF           | 0:50          |
+| Etihad Airways | ETD423          | Manila Int'l (MNL)            | RPLL             | Abu Dhabi Int'l (AUH)         | OMAA           | 7:44          |
+| Etihad Airways | ETD428          | Abu Dhabi Int'l (AUH)         | OMAA             | Manila Int'l (MNL)            | RPLL           | 8:50          |
+| Etihad Airways | ETD431          | Phuket Int'l (HKT)            | VTSP             | Abu Dhabi Int'l (AUH)         | OMAA           | 5:31          |
+| Etihad Airways | ETD454          | Abu Dhabi Int'l (AUH)         | OMAA             | Sydney (SYD)                  | YSSY           | 13:19         |
+| Etihad Airways | ETD455          | Sydney (SYD)                  | YSSY             | Abu Dhabi Int'l (AUH)         | OMAA           | 13:33         |
+| Etihad Airways | ETD460          | Abu Dhabi Int'l (AUH)         | OMAA             | Melbourne Tullamarine (MEL)   | YMML           | 12:55         |
+| Etihad Airways | ETD461          | Melbourne Tullamarine (MEL)   | YMML             | Abu Dhabi Int'l (AUH)         | OMAA           | 13:20         |
 
 </details>
 
@@ -662,6 +704,7 @@
 
 | Airline        | Flight Number   | Departure                        | Departure ICAO   | Arrival                        | Arrival ICAO   | Flight Time   |
 |:---------------|:----------------|:---------------------------------|:-----------------|:-------------------------------|:---------------|:--------------|
+| Japan Airlines | JAL4            | Tokyo Int'l (HND)                | RJTT             | John F Kennedy Intl (JFK)      | KJFK           | 11:36         |
 | Japan Airlines | JAL9            | Chicago O'Hare Intl (ORD)        | KORD             | Tokyo Int'l (HND)              | RJTT           | 11:45         |
 | Japan Airlines | JAL10           | Tokyo Int'l (HND)                | RJTT             | Chicago O'Hare Intl (ORD)      | KORD           | 11:29         |
 | Japan Airlines | JAL11           | Dallas-Fort Worth Intl (DFW)     | KDFW             | Tokyo Int'l (HND)              | RJTT           | 12:06         |
@@ -682,6 +725,7 @@
 
 | Airline                  | Flight Number   | Departure                        | Departure ICAO   | Arrival                          | Arrival ICAO   | Flight Time   |
 |:-------------------------|:----------------|:---------------------------------|:-----------------|:---------------------------------|:---------------|:--------------|
+| KLM Royal Dutch Airlines | KLM565          | Amsterdam Schiphol (AMS)         | EHAM             | Jomo Kenyatta Int'l (NBO)        | HKJK           | 7:44          |
 | KLM Royal Dutch Airlines | KLM589          | Amsterdam Schiphol (AMS)         | EHAM             | Kotoka Int'l (ACC)               | DGAA           | 5:53          |
 | KLM Royal Dutch Airlines | KLM591          | Amsterdam Schiphol (AMS)         | EHAM             | OR Tambo Int'l (JNB)             | FAOR           | 9:59          |
 | KLM Royal Dutch Airlines | KLM592          | OR Tambo Int'l (JNB)             | FAOR             | Amsterdam Schiphol (AMS)         | EHAM           | 10:31         |
@@ -690,6 +734,7 @@
 | KLM Royal Dutch Airlines | KLM611          | Amsterdam Schiphol (AMS)         | EHAM             | Chicago O'Hare Intl (ORD)        | KORD           | 7:44          |
 | KLM Royal Dutch Airlines | KLM612          | Chicago O'Hare Intl (ORD)        | KORD             | Amsterdam Schiphol (AMS)         | EHAM           | 7:16          |
 | KLM Royal Dutch Airlines | KLM621          | Amsterdam Schiphol (AMS)         | EHAM             | Hartsfield-Jackson Intl (ATL)    | KATL           | 8:20          |
+| KLM Royal Dutch Airlines | KLM635          | Amsterdam Schiphol (AMS)         | EHAM             | Harry Reid Intl (LAS)            | KLAS           | 9:59          |
 | KLM Royal Dutch Airlines | KLM681          | Amsterdam Schiphol (AMS)         | EHAM             | Vancouver Int'l (YVR)            | CYVR           | 8:43          |
 | KLM Royal Dutch Airlines | KLM713          | Amsterdam Schiphol (AMS)         | EHAM             | Johan Adolf Pengel Int'l (PBM)   | SMJP           | 8:44          |
 | KLM Royal Dutch Airlines | KLM714          | Johan Adolf Pengel Int'l (PBM)   | SMJP             | Amsterdam Schiphol (AMS)         | EHAM           | 8:17          |
@@ -698,11 +743,13 @@
 | KLM Royal Dutch Airlines | KLM791          | Amsterdam Schiphol (AMS)         | EHAM             | São Paulo-Guarulhos Int'l (GRU)  | SBGR           | 11:35         |
 | KLM Royal Dutch Airlines | KLM792          | São Paulo-Guarulhos Int'l (GRU)  | SBGR             | Amsterdam Schiphol (AMS)         | EHAM           | 11:07         |
 | KLM Royal Dutch Airlines | KLM835          | Amsterdam Schiphol (AMS)         | EHAM             | Singapore Changi (SIN)           | WSSS           | 12:07         |
+| KLM Royal Dutch Airlines | KLM835          | Singapore Changi (SIN)           | WSSS             | Ngurah Rai/Bali Intl (DPS)       | WADD           | 2:21          |
 | KLM Royal Dutch Airlines | KLM836          | Singapore Changi (SIN)           | WSSS             | Amsterdam Schiphol (AMS)         | EHAM           | 12:39         |
 | KLM Royal Dutch Airlines | KLM855          | Amsterdam Schiphol (AMS)         | EHAM             | Incheon Int'l (ICN)              | RKSI           | 10:49         |
 | KLM Royal Dutch Airlines | KLM856          | Incheon Int'l (ICN)              | RKSI             | Amsterdam Schiphol (AMS)         | EHAM           | 12:57         |
 | KLM Royal Dutch Airlines | KLM875          | Amsterdam Schiphol (AMS)         | EHAM             | Suvarnabhumi Bangkok Int'l (BKK) | VTBS           | 10:50         |
 | KLM Royal Dutch Airlines | KLM876          | Suvarnabhumi Bangkok Int'l (BKK) | VTBS             | Amsterdam Schiphol (AMS)         | EHAM           | 11:30         |
+| KLM Royal Dutch Airlines | KLM879          | Amsterdam Schiphol (AMS)         | EHAM             | Bengaluru Int'l (BLR)            | VOBL           | 8:46          |
 
 </details>
 
@@ -723,10 +770,12 @@
 | Korean Air | KAL92           | Boston Logan Intl (BOS)            | KBOS             | Incheon Int'l (ICN)                | RKSI           | 13:40         |
 | Korean Air | KAL93           | Incheon Int'l (ICN)                | RKSI             | Washington Dulles Intl (IAD)       | KIAD           | 13:26         |
 | Korean Air | KAL94           | Washington Dulles Intl (IAD)       | KIAD             | Incheon Int'l (ICN)                | RKSI           | 13:55         |
+| Korean Air | KAL177          | Incheon Int'l (ICN)                | RKSI             | Hong Kong Int'l (HKG)              | VHHH           | 3:14          |
 | Korean Air | KAL178          | Hong Kong Int'l (HKG)              | VHHH             | Incheon Int'l (ICN)                | RKSI           | 3:18          |
 | Korean Air | KAL401          | Incheon Int'l (ICN)                | RKSI             | Sydney (SYD)                       | YSSY           | 9:16          |
 | Korean Air | KAL475          | Incheon Int'l (ICN)                | RKSI             | Tan Son Nhat Int'l (SGN)           | VVTS           | 5:03          |
 | Korean Air | KAL476          | Tan Son Nhat Int'l (SGN)           | VVTS             | Incheon Int'l (ICN)                | RKSI           | 4:44          |
+| Korean Air | KAL615          | Incheon Int'l (ICN)                | RKSI             | Mactan-Cebu Int'l (CEB)            | RPVM           | 3:56          |
 | Korean Air | KAL616          | Mactan-Cebu Int'l (CEB)            | RPVM             | Incheon Int'l (ICN)                | RKSI           | 4:11          |
 | Korean Air | KAL627          | Incheon Int'l (ICN)                | RKSI             | Jakarta-Soekarno-Hatta Int'l (CGK) | WIII           | 6:30          |
 | Korean Air | KAL628          | Jakarta-Soekarno-Hatta Int'l (CGK) | WIII             | Incheon Int'l (ICN)                | RKSI           | 7:05          |
@@ -745,6 +794,7 @@
 | Korean Air | KAL926          | Amsterdam Schiphol (AMS)           | EHAM             | Incheon Int'l (ICN)                | RKSI           | 11:14         |
 | Korean Air | KAL931          | Incheon Int'l (ICN)                | RKSI             | Leonardo da Vinci Int'l (FCO)      | LIRF           | 12:27         |
 | Korean Air | KAL932          | Leonardo da Vinci Int'l (FCO)      | LIRF             | Incheon Int'l (ICN)                | RKSI           | 10:42         |
+| Korean Air | KAL937          | Incheon Int'l (ICN)                | RKSI             | Vienna Int'l (VIE)                 | LOWW           | 12:10         |
 | Korean Air | KAL938          | Vienna Int'l (VIE)                 | LOWW             | Incheon Int'l (ICN)                | RKSI           | 10:01         |
 | Korean Air | KAL945          | Incheon Int'l (ICN)                | RKSI             | Frankfurt Int'l (FRA)              | EDDF           | 13:01         |
 | Korean Air | KAL946          | Frankfurt Int'l (FRA)              | EDDF             | Incheon Int'l (ICN)                | RKSI           | 11:01         |
@@ -759,8 +809,10 @@
 |:---------------|:----------------|:---------------------------------|:-----------------|:---------------------------------|:---------------|:--------------|
 | Kuwait Airways | KAC101          | Kuwait Int'l (KWI)               | OKKK             | London Heathrow (LHR)            | EGLL           | 6:20          |
 | Kuwait Airways | KAC102          | London Heathrow (LHR)            | EGLL             | Kuwait Int'l (KWI)               | OKKK           | 5:50          |
+| Kuwait Airways | KAC104          | London Heathrow (LHR)            | EGLL             | Kuwait Int'l (KWI)               | OKKK           | 5:50          |
 | Kuwait Airways | KAC107          | Kuwait Int'l (KWI)               | OKKK             | London Heathrow (LHR)            | EGLL           | 6:20          |
 | Kuwait Airways | KAC108          | London Heathrow (LHR)            | EGLL             | Kuwait Int'l (KWI)               | OKKK           | 5:50          |
+| Kuwait Airways | KAC117          | Kuwait Int'l (KWI)               | OKKK             | John F Kennedy Intl (JFK)        | KJFK           | 13:10         |
 | Kuwait Airways | KAC151          | Kuwait Int'l (KWI)               | OKKK             | Istanbul Airport (IST)           | LTFM           | 3:25          |
 | Kuwait Airways | KAC152          | Istanbul Airport (IST)           | LTFM             | Kuwait Int'l (KWI)               | OKKK           | 2:35          |
 | Kuwait Airways | KAC156          | Istanbul Airport (IST)           | LTFM             | Kuwait Int'l (KWI)               | OKKK           | 3:15          |
@@ -787,10 +839,11 @@
 <details>
 <summary>Pakistan International Airlines</summary>
 
-| Airline                         | Flight Number   | Departure                  | Departure ICAO   | Arrival             | Arrival ICAO   | Flight Time   |
-|:--------------------------------|:----------------|:---------------------------|:-----------------|:--------------------|:---------------|:--------------|
-| Pakistan International Airlines | PIA740          | King Abdulaziz Int'l (JED) | OEJN             | Multan Int'l (MUX)  | OPMT           | 4:30          |
-| Pakistan International Airlines | PIA746          | King Abdulaziz Int'l (JED) | OEJN             | Sialkot Int'l (SKT) | OPST           | 5:05          |
+| Airline                         | Flight Number   | Departure                  | Departure ICAO   | Arrival                    | Arrival ICAO   | Flight Time   |
+|:--------------------------------|:----------------|:---------------------------|:-----------------|:---------------------------|:---------------|:--------------|
+| Pakistan International Airlines | PIA735          | Peshawar Int'l (PEW)       | OPPS             | King Abdulaziz Int'l (JED) | OEJN           | 4:40          |
+| Pakistan International Airlines | PIA740          | King Abdulaziz Int'l (JED) | OEJN             | Multan Int'l (MUX)         | OPMT           | 4:30          |
+| Pakistan International Airlines | PIA746          | King Abdulaziz Int'l (JED) | OEJN             | Sialkot Int'l (SKT)        | OPST           | 5:05          |
 
 </details>
 
@@ -838,9 +891,11 @@
 | Qatar Airways | QTR273          | Hamad Int'l (DOH)                          | OTHH             | Amsterdam Schiphol (AMS)           | EHAM           | 7:30          |
 | Qatar Airways | QTR274          | Amsterdam Schiphol (AMS)                   | EHAM             | Hamad Int'l (DOH)                  | OTHH           | 6:22          |
 | Qatar Airways | QTR328          | London Gatwick (LGW)                       | EGKK             | Hamad Int'l (DOH)                  | OTHH           | 6:24          |
+| Qatar Airways | QTR417          | Beirut Air Base/Rafic Hariri Int'l (BEY)   | OLBA             | Hamad Int'l (DOH)                  | OTHH           | 3:40          |
 | Qatar Airways | QTR556          | Hamad Int'l (DOH)                          | OTHH             | Chatrapati Shivaji Int'l (BOM)     | VABB           | 3:05          |
 | Qatar Airways | QTR572          | Hamad Int'l (DOH)                          | OTHH             | Bengaluru Int'l (BLR)              | VOBL           | 4:00          |
 | Qatar Airways | QTR675          | Male Int'l (MLE)                           | VRMM             | Hamad Int'l (DOH)                  | OTHH           | 4:25          |
+| Qatar Airways | QTR677          | Male Int'l (MLE)                           | VRMM             | Hamad Int'l (DOH)                  | OTHH           | 4:25          |
 | Qatar Airways | QTR701          | Hamad Int'l (DOH)                          | OTHH             | John F Kennedy Intl (JFK)          | KJFK           | 13:00         |
 | Qatar Airways | QTR702          | John F Kennedy Intl (JFK)                  | KJFK             | Hamad Int'l (DOH)                  | OTHH           | 12:00         |
 | Qatar Airways | QTR703          | Hamad Int'l (DOH)                          | OTHH             | John F Kennedy Intl (JFK)          | KJFK           | 13:20         |
@@ -907,13 +962,14 @@
 <details>
 <summary>Rossiya Airlines</summary>
 
-| Airline          | Flight Number   | Departure                | Departure ICAO   | Arrival                          | Arrival ICAO   | Flight Time   |
-|:-----------------|:----------------|:-------------------------|:-----------------|:---------------------------------|:---------------|:--------------|
-| Rossiya Airlines | SDM6251         | Sheremetyevo Int'l (SVO) | UUEE             | Vladivostok Int'l (VVO)          | UHWW           | 7:55          |
-| Rossiya Airlines | SDM6273         | Sheremetyevo Int'l (SVO) | UUEE             | Yuzhno-Sakhalinsk (UUS)          | UHSS           | 7:49          |
-| Rossiya Airlines | SDM6274         | Yuzhno-Sakhalinsk (UUS)  | UHSS             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:20          |
-| Rossiya Airlines | SDM6291         | Sheremetyevo Int'l (SVO) | UUEE             | Sokol (GDX)                      | UHMM           | 6:57          |
-| Rossiya Airlines | SDM6927         | Sheremetyevo Int'l (SVO) | UUEE             | Juan Gualberto Gomez Int'l (VRA) | MUVR           | 12:53         |
+| Airline          | Flight Number   | Departure                        | Departure ICAO   | Arrival                          | Arrival ICAO   | Flight Time   |
+|:-----------------|:----------------|:---------------------------------|:-----------------|:---------------------------------|:---------------|:--------------|
+| Rossiya Airlines | SDM6251         | Sheremetyevo Int'l (SVO)         | UUEE             | Vladivostok Int'l (VVO)          | UHWW           | 7:55          |
+| Rossiya Airlines | SDM6273         | Sheremetyevo Int'l (SVO)         | UUEE             | Yuzhno-Sakhalinsk (UUS)          | UHSS           | 7:49          |
+| Rossiya Airlines | SDM6274         | Yuzhno-Sakhalinsk (UUS)          | UHSS             | Sheremetyevo Int'l (SVO)         | UUEE           | 8:20          |
+| Rossiya Airlines | SDM6291         | Sheremetyevo Int'l (SVO)         | UUEE             | Sokol (GDX)                      | UHMM           | 6:57          |
+| Rossiya Airlines | SDM6927         | Sheremetyevo Int'l (SVO)         | UUEE             | Juan Gualberto Gomez Int'l (VRA) | MUVR           | 12:53         |
+| Rossiya Airlines | SDM6928         | Juan Gualberto Gomez Int'l (VRA) | MUVR             | Sheremetyevo Int'l (SVO)         | UUEE           | 12:39         |
 
 </details>
 
@@ -922,6 +978,7 @@
 
 | Airline   | Flight Number   | Departure                           | Departure ICAO   | Arrival                            | Arrival ICAO   | Flight Time   |
 |:----------|:----------------|:------------------------------------|:-----------------|:-----------------------------------|:---------------|:--------------|
+| Saudia    | SVA21           | King Abdulaziz Int'l (JED)          | OEJN             | John F Kennedy Intl (JFK)          | KJFK           | 12:35         |
 | Saudia    | SVA23           | King Khalid Int'l (RUH)             | OERK             | John F Kennedy Intl (JFK)          | KJFK           | 13:05         |
 | Saudia    | SVA820          | Prince Mohammad Bin Abdulaziz (MED) | OEMA             | Jakarta-Soekarno-Hatta Int'l (CGK) | WIII           | 10:00         |
 | Saudia    | SVA830          | Prince Mohammad Bin Abdulaziz (MED) | OEMA             | Kuala Lumpur Int'l (KUL)           | WMKK           | 8:15          |
@@ -1043,20 +1100,26 @@
 | Turkish Airlines | THY12           | John F Kennedy Intl (JFK)    | KJFK             | Istanbul Airport (IST)                    | LTFM           | 8:13          |
 | Turkish Airlines | THY17           | Istanbul Airport (IST)       | LTFM             | Toronto Pearson Int'l (YYZ)               | CYYZ           | 9:22          |
 | Turkish Airlines | THY18           | Istanbul Airport (IST)       | LTFM             | Chatrapati Shivaji Int'l (BOM)            | VABB           | 7:05          |
+| Turkish Airlines | THY18           | Toronto Pearson Int'l (YYZ)  | CYYZ             | Istanbul Airport (IST)                    | LTFM           | 9:50          |
 | Turkish Airlines | THY20           | Istanbul Airport (IST)       | LTFM             | Incheon Int'l (ICN)                       | RKSI           | 9:39          |
+| Turkish Airlines | THY26           | Istanbul Airport (IST)       | LTFM             | Shanghai Pudong Int'l (PVG)               | ZSPD           | 9:17          |
 | Turkish Airlines | THY27           | Shanghai Pudong Int'l (PVG)  | ZSPD             | Istanbul Airport (IST)                    | LTFM           | 10:42         |
 | Turkish Airlines | THY33           | Istanbul Airport (IST)       | LTFM             | Houston Bush Int'ctl (IAH)                | KIAH           | 12:40         |
+| Turkish Airlines | THY34           | Houston Bush Int'ctl (IAH)   | KIAH             | Istanbul Airport (IST)                    | LTFM           | 10:37         |
 | Turkish Airlines | THY55           | Singapore Changi (SIN)       | WSSS             | Istanbul Airport (IST)                    | LTFM           | 11:00         |
 | Turkish Airlines | THY61           | Kuala Lumpur Int'l (KUL)     | WMKK             | Istanbul Airport (IST)                    | LTFM           | 10:25         |
 | Turkish Airlines | THY71           | Hong Kong Int'l (HKG)        | VHHH             | Istanbul Airport (IST)                    | LTFM           | 11:25         |
 | Turkish Airlines | THY73           | Guangzhou Baiyun Int'l (CAN) | ZGGG             | Istanbul Airport (IST)                    | LTFM           | 10:26         |
 | Turkish Airlines | THY75           | Istanbul Airport (IST)       | LTFM             | Vancouver Int'l (YVR)                     | CYVR           | 11:50         |
+| Turkish Airlines | THY76           | Vancouver Int'l (YVR)        | CYVR             | Istanbul Airport (IST)                    | LTFM           | 11:20         |
 | Turkish Airlines | THY77           | Istanbul Airport (IST)       | LTFM             | Miami Intl (MIA)                          | KMIA           | 11:38         |
+| Turkish Airlines | THY78           | Miami Intl (MIA)             | KMIA             | Istanbul Airport (IST)                    | LTFM           | 11:20         |
 | Turkish Airlines | THY89           | Beijing Capital Int'l (PEK)  | ZBAA             | Istanbul Airport (IST)                    | LTFM           | 9:39          |
 | Turkish Airlines | THY91           | Incheon Int'l (ICN)          | RKSI             | Istanbul Airport (IST)                    | LTFM           | 11:14         |
 | Turkish Airlines | THY179          | Istanbul Airport (IST)       | LTFM             | Los Angeles Intl (LAX)                    | KLAX           | 12:13         |
 | Turkish Airlines | THY415          | Istanbul Airport (IST)       | LTFM             | Vnukovo (VKO)                             | UUWW           | 3:30          |
 | Turkish Airlines | THY416          | Vnukovo (VKO)                | UUWW             | Istanbul Airport (IST)                    | LTFM           | 3:40          |
+| Turkish Airlines | THY617          | Istanbul Airport (IST)       | LTFM             | Mohammed V Int'l (CMN)                    | GMMN           | 4:45          |
 | Turkish Airlines | THY710          | Istanbul Airport (IST)       | LTFM             | Islamabad International Airport (ISB)     | OPIS           | 5:05          |
 | Turkish Airlines | THY716          | Istanbul Airport (IST)       | LTFM             | Indira Gandhi Int'l (DEL)                 | VIDP           | 5:45          |
 | Turkish Airlines | THY720          | Istanbul Airport (IST)       | LTFM             | Chatrapati Shivaji Int'l (BOM)            | VABB           | 5:50          |
@@ -1070,6 +1133,7 @@
 | Turkish Airlines | THY1980         | London Heathrow (LHR)        | EGLL             | Istanbul Airport (IST)                    | LTFM           | 3:30          |
 | Turkish Airlines | THY1985         | Istanbul Airport (IST)       | LTFM             | London Heathrow (LHR)                     | EGLL           | 2:25          |
 | Turkish Airlines | THY2336         | Istanbul Airport (IST)       | LTFM             | İzmir Adnan Menderes Int'l (ADB)          | LTBJ           | 0:55          |
+| Turkish Airlines | THY2564         | Istanbul Airport (IST)       | LTFM             | Dalaman (DLM)                             | LTBS           | 1:10          |
 | Turkish Airlines | THY6074         | Miami Intl (MIA)             | KMIA             | Istanbul Airport (IST)                    | LTFM           | 9:48          |
 
 </details>
@@ -1077,10 +1141,11 @@
 <details>
 <summary>Turkmenistan Airlines</summary>
 
-| Airline               | Flight Number   | Departure             | Departure ICAO   | Arrival        | Arrival ICAO   | Flight Time   |
-|:----------------------|:----------------|:----------------------|:-----------------|:---------------|:---------------|:--------------|
-| Turkmenistan Airlines | TUA428          | London Gatwick (LGW)  | EGKK             | Ashgabat (ASB) | UTAA           | 5:56          |
-| Turkmenistan Airlines | TUA464          | Frankfurt Int'l (FRA) | EDDF             | Ashgabat (ASB) | UTAA           | 5:10          |
+| Airline               | Flight Number   | Departure                   | Departure ICAO   | Arrival        | Arrival ICAO   | Flight Time   |
+|:----------------------|:----------------|:----------------------------|:-----------------|:---------------|:---------------|:--------------|
+| Turkmenistan Airlines | TUA428          | London Gatwick (LGW)        | EGKK             | Ashgabat (ASB) | UTAA           | 5:56          |
+| Turkmenistan Airlines | TUA464          | Frankfurt Int'l (FRA)       | EDDF             | Ashgabat (ASB) | UTAA           | 5:10          |
+| Turkmenistan Airlines | TUA606          | Beijing Capital Int'l (PEK) | ZBAA             | Ashgabat (ASB) | UTAA           | 6:45          |
 
 </details>
 
