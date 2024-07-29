@@ -918,6 +918,14 @@
 </details>
 
 <details>
+<summary>TAAG Angola Airlines</summary>
+
+| Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
+|---------------|-------------------|----------------|-----------------|--------------|---------------------|
+| DTA578 | OR Tambo Int'l (JNB) | FAOR | Quatro de Fevereiro (LAD) | FNLU | 03:20 |
+</details>
+
+<details>
 <summary>Thai Airways</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
@@ -1029,13 +1037,5 @@
 | UAL870 | Sydney (SYD) | YSSY | San Francisco Int'l (SFO) | KSFO | 12:31 |
 | UAL889 | Beijing Capital Int'l (PEK) | ZBAA | San Francisco Int'l (SFO) | KSFO | 11:07 |
 | UAL858 | Shanghai Pudong Int'l (PVG) | ZSPD | San Francisco Int'l (SFO) | KSFO | 10:48 |
-</details>
-
-<details>
-<summary>Unknown Airline</summary>
-
-| Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
-|---------------|-------------------|----------------|-----------------|--------------|---------------------|
-| DTA578 | OR Tambo Int'l (JNB) | FAOR | Quatro de Fevereiro (LAD) | FNLU | 03:20 |
 </details>
 
