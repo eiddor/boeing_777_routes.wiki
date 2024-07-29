@@ -1,5 +1,5 @@
 <details>
-<summary>### AeroLogic</summary>
+<summary>AeroLogic</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -15,7 +15,7 @@
 </details>
 
 <details>
-<summary>### Air Canada</summary>
+<summary>Air Canada</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -29,7 +29,7 @@
 </details>
 
 <details>
-<summary>### Air China</summary>
+<summary>Air China</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -37,7 +37,7 @@
 </details>
 
 <details>
-<summary>### Air China Cargo</summary>
+<summary>Air China Cargo</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-<summary>### Air France</summary>
+<summary>Air France</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -57,7 +57,7 @@
 </details>
 
 <details>
-<summary>### Air India</summary>
+<summary>Air India</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -72,7 +72,7 @@
 </details>
 
 <details>
-<summary>### All Nippon Airways</summary>
+<summary>All Nippon Airways</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -81,7 +81,7 @@
 </details>
 
 <details>
-<summary>### Asiana Airlines Inc.</summary>
+<summary>Asiana Airlines Inc.</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -99,7 +99,7 @@
 </details>
 
 <details>
-<summary>### Atlas Air</summary>
+<summary>Atlas Air</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -112,7 +112,7 @@
 </details>
 
 <details>
-<summary>### British Airways</summary>
+<summary>British Airways</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -121,7 +121,7 @@
 </details>
 
 <details>
-<summary>### China Airlines</summary>
+<summary>China Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -136,7 +136,7 @@
 </details>
 
 <details>
-<summary>### China Cargo Airlines</summary>
+<summary>China Cargo Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -153,7 +153,7 @@
 </details>
 
 <details>
-<summary>### China Southern Air Cargo</summary>
+<summary>China Southern Air Cargo</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -166,7 +166,7 @@
 </details>
 
 <details>
-<summary>### China Southern Airlines</summary>
+<summary>China Southern Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -184,7 +184,7 @@
 </details>
 
 <details>
-<summary>### DHL Air UK</summary>
+<summary>DHL Air UK</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -194,7 +194,7 @@
 </details>
 
 <details>
-<summary>### EVA Air</summary>
+<summary>EVA Air</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -209,7 +209,7 @@
 </details>
 
 <details>
-<summary>### Emirates Airlines</summary>
+<summary>Emirates Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -236,7 +236,7 @@
 </details>
 
 <details>
-<summary>### Ethiopian Airlines</summary>
+<summary>Ethiopian Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -249,7 +249,7 @@
 </details>
 
 <details>
-<summary>### Federal Express</summary>
+<summary>Federal Express</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -281,7 +281,7 @@
 </details>
 
 <details>
-<summary>### Kalitta Air</summary>
+<summary>Kalitta Air</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -291,7 +291,7 @@
 </details>
 
 <details>
-<summary>### Korean Air</summary>
+<summary>Korean Air</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -309,7 +309,7 @@
 </details>
 
 <details>
-<summary>### Lufthansa Cargo</summary>
+<summary>Lufthansa Cargo</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -320,7 +320,7 @@
 </details>
 
 <details>
-<summary>### Pakistan International Airlines</summary>
+<summary>Pakistan International Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -328,7 +328,7 @@
 </details>
 
 <details>
-<summary>### Polar Air Cargo</summary>
+<summary>Polar Air Cargo</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -336,7 +336,7 @@
 </details>
 
 <details>
-<summary>### Qatar Airways</summary>
+<summary>Qatar Airways</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -357,7 +357,7 @@
 </details>
 
 <details>
-<summary>### Saudia</summary>
+<summary>Saudia</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -367,7 +367,7 @@
 </details>
 
 <details>
-<summary>### Singapore Airlines</summary>
+<summary>Singapore Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
