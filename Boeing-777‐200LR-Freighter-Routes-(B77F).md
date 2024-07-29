@@ -1,6 +1,5 @@
-### AeroLogic
 <details>
-<summary>Show Flights</summary>
+<summary>### AeroLogic</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -15,9 +14,8 @@
 | BOX585 | Shenzhen Bao'an Int'l (SZX) | ZGSZ | Anchorage Intl (ANC) | PANC | 08:39 |
 </details>
 
-### Air Canada
 <details>
-<summary>Show Flights</summary>
+<summary>### Air Canada</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -30,18 +28,16 @@
 | ACA34 | Sydney (SYD) | YSSY | Vancouver Int'l (YVR) | CYVR | 13:35 |
 </details>
 
-### Air China
 <details>
-<summary>Show Flights</summary>
+<summary>### Air China</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
 | CCA1028 | Adolfo Suárez Madrid-Barajas (MAD) | LEMD | Hangzhou Xiaoshan Int'l (HGH) | ZSHC | 12:00 |
 </details>
 
-### Air China Cargo
 <details>
-<summary>Show Flights</summary>
+<summary>### Air China Cargo</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -52,18 +48,16 @@
 | CAO1015 | Shanghai Pudong Int'l (PVG) | ZSPD | Anchorage Intl (ANC) | PANC | 07:32 |
 </details>
 
-### Air France
 <details>
-<summary>Show Flights</summary>
+<summary>### Air France</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
 | AFR6728 | Charles de Gaulle/Roissy (CDG) | LFPG | Beijing Capital Int'l (PEK) | ZBAA | 10:07 |
 </details>
 
-### Air India
 <details>
-<summary>Show Flights</summary>
+<summary>### Air India</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -77,9 +71,8 @@
 | AIC175 | Bengaluru Int'l (BLR) | VOBL | San Francisco Int'l (SFO) | KSFO | 15:56 |
 </details>
 
-### All Nippon Airways
 <details>
-<summary>Show Flights</summary>
+<summary>### All Nippon Airways</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -87,9 +80,8 @@
 | ANA8402 | Narita Int'l (NRT) | RJAA | Chicago O'Hare Intl (ORD) | KORD | 10:35 |
 </details>
 
-### Asiana Airlines Inc.
 <details>
-<summary>Show Flights</summary>
+<summary>### Asiana Airlines Inc.</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -106,9 +98,8 @@
 | AAR762 | Jakarta-Soekarno-Hatta Int'l (CGK) | WIII | Incheon Int'l (ICN) | RKSI | 07:00 |
 </details>
 
-### Atlas Air
 <details>
-<summary>Show Flights</summary>
+<summary>### Atlas Air</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -120,9 +111,8 @@
 | GTI8177 | Xiamen Gaoqi Int'l (XMN) | ZSAM | Anchorage Intl (ANC) | PANC | 09:03 |
 </details>
 
-### British Airways
 <details>
-<summary>Show Flights</summary>
+<summary>### British Airways</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -130,9 +120,8 @@
 | BAW126 | Hamad Int'l (DOH) | OTHH | London Heathrow (LHR) | EGLL | 07:00 |
 </details>
 
-### China Airlines
 <details>
-<summary>Show Flights</summary>
+<summary>### China Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -146,9 +135,8 @@
 | CAL5835 | Taiwan Taoyuan Int'l (TPE) | RCTP | Hong Kong Int'l (HKG) | VHHH | 01:15 |
 </details>
 
-### China Cargo Airlines
 <details>
-<summary>Show Flights</summary>
+<summary>### China Cargo Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -164,9 +152,8 @@
 | CKK221 CKK223 | Shanghai Pudong Int'l (PVG) | ZSPD | Los Angeles Intl (LAX) | KLAX | 11:45 |
 </details>
 
-### China Southern Air Cargo
 <details>
-<summary>Show Flights</summary>
+<summary>### China Southern Air Cargo</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -178,9 +165,8 @@
 | CSG2537 CSG2545 | Guangzhou Baiyun Int'l (CAN) | ZGGG | Anchorage Intl (ANC) | PANC | 09:03 |
 </details>
 
-### China Southern Airlines
 <details>
-<summary>Show Flights</summary>
+<summary>### China Southern Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -197,9 +183,8 @@
 | CSN495 | Shanghai Pudong Int'l (PVG) | ZSPD | Amsterdam Schiphol (AMS) | EHAM | 11:30 |
 </details>
 
-### DHL Air UK
 <details>
-<summary>Show Flights</summary>
+<summary>### DHL Air UK</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -208,9 +193,8 @@
 | DHK521 | Hong Kong Int'l (HKG) | VHHH | Cincinnati/Northern Kentucky International Airport (CVG) | KCVG | 13:35 |
 </details>
 
-### EVA Air
 <details>
-<summary>Show Flights</summary>
+<summary>### EVA Air</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -224,9 +208,8 @@
 | EVA656 EVA658 EVA668 EVA692 | Taiwan Taoyuan Int'l (TPE) | RCTP | Anchorage Intl (ANC) | PANC | 08:18 |
 </details>
 
-### Emirates Airlines
 <details>
-<summary>Show Flights</summary>
+<summary>### Emirates Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -252,9 +235,8 @@
 | UAE9820 | Sydney (SYD) | YSSY | Hong Kong Int'l (HKG) | VHHH | 08:31 |
 </details>
 
-### Ethiopian Airlines
 <details>
-<summary>Show Flights</summary>
+<summary>### Ethiopian Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -266,9 +248,8 @@
 | ETH637 | Chengdu Tianfu Int'l (TFU) | ZUTF | Bole Int'l (ADD) | HAAB | 08:26 |
 </details>
 
-### Federal Express
 <details>
-<summary>Show Flights</summary>
+<summary>### Federal Express</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -299,9 +280,8 @@
 | FDX90 | Shanghai Pudong Int'l (PVG) | ZSPD | Memphis Intl (MEM) | KMEM | 12:41 |
 </details>
 
-### Kalitta Air
 <details>
-<summary>Show Flights</summary>
+<summary>### Kalitta Air</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -310,9 +290,8 @@
 | CKS641 | Anchorage Intl (ANC) | PANC | Cincinnati/Northern Kentucky International Airport (CVG) | KCVG | 05:34 |
 </details>
 
-### Korean Air
 <details>
-<summary>Show Flights</summary>
+<summary>### Korean Air</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -329,9 +308,8 @@
 | KAL249 | Shanghai Pudong Int'l (PVG) | ZSPD | Anchorage Intl (ANC) | PANC | 07:43 |
 </details>
 
-### Lufthansa Cargo
 <details>
-<summary>Show Flights</summary>
+<summary>### Lufthansa Cargo</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -341,27 +319,24 @@
 | GEC8441 | Zhengzhou Xinzheng Int'l (CGO) | ZHCC | Frankfurt Int'l (FRA) | EDDF | 12:05 |
 </details>
 
-### Pakistan International Airlines
 <details>
-<summary>Show Flights</summary>
+<summary>### Pakistan International Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
 | PIA784 | Toronto Pearson Int'l (YYZ) | CYYZ | Jinnah Int'l (KHI) | OPKC | 12:37 |
 </details>
 
-### Polar Air Cargo
 <details>
-<summary>Show Flights</summary>
+<summary>### Polar Air Cargo</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
 | PAC956 | Cincinnati/Northern Kentucky International Airport (CVG) | KCVG | Narita Int'l (NRT) | RJAA | 12:03 |
 </details>
 
-### Qatar Airways
 <details>
-<summary>Show Flights</summary>
+<summary>### Qatar Airways</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -381,9 +356,8 @@
 | QTR774 QTR780 | São Paulo-Guarulhos Int'l (GRU) | SBGR | Hamad Int'l (DOH) | OTHH | 14:39 |
 </details>
 
-### Saudia
 <details>
-<summary>Show Flights</summary>
+<summary>### Saudia</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
@@ -392,9 +366,8 @@
 | SVA983 SVA985 | Hong Kong Int'l (HKG) | VHHH | King Khalid Int'l (RUH) | OERK | 08:54 |
 </details>
 
-### Singapore Airlines
 <details>
-<summary>Show Flights</summary>
+<summary>### Singapore Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
