@@ -467,19 +467,19 @@
 </details>
 
 <details>
-<summary>Turkish Airlines</summary>
-
-| Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
-|---------------|-------------------|----------------|-----------------|--------------|---------------------|
-| [THY6362](https://flightaware.com/live/flight/THY6362) | Houston Bush Int'ctl (IAH) | [KIAH](https://flightaware.com/live/airport/KIAH) | Istanbul Airport (IST) | [LTFM](https://flightaware.com/live/airport/LTFM) | 10:50 |
-</details>
-
-<details>
-<summary>Unknown Airline</summary>
+<summary>Tasman Cargo Airlines</summary>
 
 | Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
 |---------------|-------------------|----------------|-----------------|--------------|---------------------|
 | [TMN22](https://flightaware.com/live/flight/TMN22) | Hong Kong Int'l (HKG) | [VHHH](https://flightaware.com/live/airport/VHHH) | Sydney (SYD) | [YSSY](https://flightaware.com/live/airport/YSSY) | 08:15 |
 | [TMN21](https://flightaware.com/live/flight/TMN21) | Sydney (SYD) | [YSSY](https://flightaware.com/live/airport/YSSY) | Hong Kong Int'l (HKG) | [VHHH](https://flightaware.com/live/airport/VHHH) | 08:16 |
+</details>
+
+<details>
+<summary>Turkish Airlines</summary>
+
+| Flight Number | Departure Airport | Departure ICAO | Arrival Airport | Arrival ICAO | Average Flight Time |
+|---------------|-------------------|----------------|-----------------|--------------|---------------------|
+| [THY6362](https://flightaware.com/live/flight/THY6362) | Houston Bush Int'ctl (IAH) | [KIAH](https://flightaware.com/live/airport/KIAH) | Istanbul Airport (IST) | [LTFM](https://flightaware.com/live/airport/LTFM) | 10:50 |
 </details>
 
